@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --bg: #090b10;
+  --bg-elevated: #11151f;
+  --bg-subtle: #171d2a;
+  --border: rgba(255, 255, 255, 0.085);
+  --border-strong: rgba(255, 255, 255, 0.17);
+  --fg: #f4f6fa;
+  --fg-muted: #98a2b3;
+  --fg-faint: #667085;
+  --accent: #3b82f6;
+  --accent-bright: #60a5fa;
+  --accent-soft: rgba(59, 130, 246, 0.13);
+  --accent-border: rgba(96, 165, 250, 0.32);
+  --shadow-card: 0 24px 60px -32px rgba(0, 0, 0, 0.72);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg: #f6f7fa;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #eceff6;
+  --border: rgba(13, 17, 23, 0.09);
+  --border-strong: rgba(13, 17, 23, 0.18);
+  --fg: #0d1117;
+  --fg-muted: #475467;
+  --fg-faint: #667085;
+  --accent: #2563eb;
+  --accent-bright: #1d4ed8;
+  --accent-soft: rgba(37, 99, 235, 0.09);
+  --accent-border: rgba(37, 99, 235, 0.28);
+  --shadow-card: 0 20px 50px -28px rgba(15, 23, 42, 0.12);
+  color-scheme: light;
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), var(--font-khmer), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-mono-code), ui-monospace, SFMono-Regular, monospace;
+  --font-khmer: var(--font-khmer), sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--fg);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+/* Editorial Display Typography inspired by deck proportions */
+.display-xl {
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 0.94;
+}
+
+.display-lg {
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+}
+
+.display-md {
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+}
+
+.khmer-text {
+  font-family: var(--font-khmer), sans-serif;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+
+/* Hairline studio surfaces */
+.studio-card {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+}
+
+.studio-pill {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.cobalt-pill {
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-bright);
+}
+
+/* Subtle dot grid for minimal depth */
+.bg-studio-grid {
+  background-image: radial-gradient(var(--border-strong) 1px, transparent 1px);
+  background-size: 28px 28px;
+}

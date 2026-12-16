@@ -1,0 +1,422 @@
+[
+  {
+    "id": "hero-cutout-nak",
+    "title": "Phal Norakrattanak — Studio Portrait",
+    "location": "Phnom Penh",
+    "year": "2026",
+    "category": "Behind the Scenes",
+    "featured": false,
+    "preserveAlpha": true,
+    "excludeFromGallery": true,
+    "source": "/Volumes/Nak Backup/Back Up/Telegram Sorted/Images/Nak.png",
+    "caption": "Studio editorial portrait of Phal Norakrattanak."
+  },
+  {
+    "id": "drive-morodok-stadium",
+    "title": "Morodok Techo National Stadium",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Aerial & Drone",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/MorodokTechoStadium.jpg",
+    "caption": "Illuminated architectural aerial of Cambodia's flagship Morodok Techo National Stadium."
+  },
+  {
+    "id": "drive-song-saa",
+    "title": "Song Saa Private Island",
+    "location": "Koh Rong Archipelago",
+    "year": "2024",
+    "category": "Aerial & Drone",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/SongSaa_Private_Island_.jpg",
+    "caption": "Turquoise coastal aerial showcasing Cambodia's premier island hospitality destination."
+  },
+  {
+    "id": "drive-smile-angkor",
+    "title": "Smile of Cambodia — Angkor Golden Hour",
+    "location": "Siem Reap",
+    "year": "2024",
+    "category": "Aerial & Drone",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/SmileofCambodia3.jpg",
+    "caption": "Golden-hour aerial frame over Angkor Wat captured for the Smile of Cambodia campaign."
+  },
+  {
+    "id": "drive-celebrating-17",
+    "title": "Celebrating Cambodia — Riverfront Night",
+    "location": "Phnom Penh",
+    "year": "2025",
+    "category": "Concerts & Events",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/Celebrating_Cambodia-17.jpg",
+    "caption": "Illuminated Chaktomuk riverfront and cultural celebrations for Celebrating Cambodia."
+  },
+  {
+    "id": "drive-gdevith",
+    "title": "Kun Bokator & Royal Dance — Stadium Performance",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Heritage & Culture",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/GDevithPerformance_.jpg",
+    "caption": "Cambodian martial artists and royal dancers performing under stadium floodlights before a packed night crowd."
+  },
+  {
+    "id": "drive-khmer-dance",
+    "title": "Khmer Classical Performance — Low-Key Stage",
+    "location": "Cambodia",
+    "year": "2024",
+    "category": "Heritage & Culture",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/KhmerDance2.jpg",
+    "caption": "Dramatic theatrical lighting framing traditional Khmer performing arts."
+  },
+  {
+    "id": "drive-seagame-6",
+    "title": "32nd SEA Games — Morodok Techo Spectacle",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Sports & Football",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/SeaGame6.jpg",
+    "caption": "Historic 32nd SEA Games stadium ceremony and national celebration in Phnom Penh."
+  },
+  {
+    "id": "drive-pkr-squad",
+    "title": "Preah Khan Reach Svay Rieng FC — Official Squad",
+    "location": "Svay Rieng",
+    "year": "2023",
+    "category": "Sports & Football",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/PKRSquad.jpg",
+    "caption": "Official club squad photography produced as Media Official for Preah Khan Reach Svay Rieng FC."
+  },
+  {
+    "id": "drive-svayrieng-stadium",
+    "title": "Svay Rieng Stadium Under Night Lights",
+    "location": "Svay Rieng",
+    "year": "2024",
+    "category": "Aerial & Drone",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/SvayRiengStadium_.jpg",
+    "caption": "Elevated night aerial of Svay Rieng Stadium glowing under matchday floodlights."
+  },
+  {
+    "id": "drive-hanuman-night",
+    "title": "Hanuman Beer Night Concert",
+    "location": "Cambodia",
+    "year": "2023",
+    "category": "Concerts & Events",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/Hanuman_Night_.jpg",
+    "caption": "Concert lighting, crowd hands, and mainstage atmosphere shot on Sony A1."
+  },
+  {
+    "id": "drive-angkor-sangkran-14",
+    "title": "Angkor Sangkranta — Heritage Celebration",
+    "location": "Siem Reap",
+    "year": "2025",
+    "category": "Heritage & Culture",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/AngkorSangkranta-14.jpg",
+    "caption": "Cultural festival coverage during Cambodia's premier Khmer New Year gathering at Angkor."
+  },
+  {
+    "id": "drive-kratie-aerial",
+    "title": "Kratié Riverfront & Bridge Aerial",
+    "location": "Kratié Province",
+    "year": "2025",
+    "category": "Aerial & Drone",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/Kratie.jpg",
+    "caption": "Sweeping Mekong aerial capturing Kratié Province for Visit Kratié."
+  },
+  {
+    "id": "drive-cdde-vr",
+    "title": "Tech & AI Workspace Lifestyle",
+    "location": "Phnom Penh",
+    "year": "2024",
+    "category": "Commercial & Lifestyle",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/CDDE1.jpg",
+    "caption": "Commercial editorial capturing VR and next-generation digital media workflows."
+  },
+  {
+    "id": "drive-jmc-offroad",
+    "title": "JMC Pickup — Off-Road Commercial Action",
+    "location": "Cambodia",
+    "year": "2024",
+    "category": "Commercial & Lifestyle",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/JMC.jpg",
+    "caption": "High-shutter automotive commercial frame freezing dynamic off-road mud spray."
+  },
+  {
+    "id": "drive-celebrating-20",
+    "title": "Celebrating Cambodia — Riverfront Giant Parade",
+    "location": "Phnom Penh",
+    "year": "2025",
+    "category": "Concerts & Events",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/Celebrating_Cambodia-20.jpg",
+    "caption": "Elevated view of giant Hanuman balloons, Naga floats, and riverfront procession during Celebrating Cambodia."
+  },
+  {
+    "id": "drive-koh-kong",
+    "title": "Koh Kong Sunset Bridge",
+    "location": "Koh Kong",
+    "year": "2024",
+    "category": "Aerial & Drone",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/Koh_Kong.jpg",
+    "caption": "Warm coastal sunset stretching across Koh Kong's river bridge."
+  },
+  {
+    "id": "drive-phnom-penh",
+    "title": "Phnom Penh Cityscape",
+    "location": "Phnom Penh",
+    "year": "2024",
+    "category": "Aerial & Drone",
+    "featured": false,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/PhnomPenh.jpg",
+    "caption": "Urban skyline perspective of Cambodia's rapidly growing capital."
+  },
+  {
+    "id": "drive-smile-7",
+    "title": "Smile of Cambodia — Cultural Heritage",
+    "location": "Siem Reap",
+    "year": "2024",
+    "category": "Heritage & Culture",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/SmileofCambodia7.jpg",
+    "caption": "Traditional Khmer attire and temple storytelling for Smile of Cambodia."
+  },
+  {
+    "id": "drive-night-remember",
+    "title": "Night to Remember — Cultural Stage",
+    "location": "Cambodia",
+    "year": "2024",
+    "category": "Heritage & Culture",
+    "featured": false,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/NightofRemember_.jpg",
+    "caption": "Atmospheric low-key stage portrait during a Khmer performing arts showcase."
+  },
+  {
+    "id": "drive-ta-som",
+    "title": "Ta Som Temple Heritage",
+    "location": "Angkor, Siem Reap",
+    "year": "2024",
+    "category": "Heritage & Culture",
+    "featured": false,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/TaSoamTemple.jpg",
+    "caption": "Ancient stone architecture and tropical roots at Ta Som Temple."
+  },
+  {
+    "id": "drive-bun-phumm",
+    "title": "Bon Phum Cultural Festival",
+    "location": "Cambodia",
+    "year": "2024",
+    "category": "Concerts & Events",
+    "featured": false,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/Bun_Phumm.jpg",
+    "caption": "Festive evening lights and cultural energy at Bon Phum."
+  },
+  {
+    "id": "drive-seagame-2",
+    "title": "32nd SEA Games — Athlete Spotlight",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Sports & Football",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/SeaGame2.jpg",
+    "caption": "On-site sports photography celebrating Cambodian athletes during the 32nd SEA Games."
+  },
+  {
+    "id": "drive-seagame-9",
+    "title": "32nd SEA Games — Championship Moment",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Sports & Football",
+    "featured": false,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/SeaGame9.jpg",
+    "caption": "Real-time sponsorship coverage produced as official agency partner for ABA Bank."
+  },
+  {
+    "id": "drive-pkr-jersey",
+    "title": "PKR Svay Rieng FC — Kit Launch Editorial",
+    "location": "Svay Rieng",
+    "year": "2023",
+    "category": "Sports & Football",
+    "featured": false,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/PKRJersey2.jpg",
+    "caption": "Editorial jersey campaign shoot for Preah Khan Reach Svay Rieng FC."
+  },
+  {
+    "id": "drive-aff-2022",
+    "title": "AFF Mitsubishi Electric Cup — Matchday",
+    "location": "Cambodia National Team",
+    "year": "2022",
+    "category": "Sports & Football",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/AFF2022.jpg",
+    "caption": "Pitchside international football coverage for the Cambodia National Team."
+  },
+  {
+    "id": "drive-truefest-5",
+    "title": "TrueFest — Live Music Stage",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Concerts & Events",
+    "featured": false,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/portfolio-site/assets/drive/TrueFest5.jpg",
+    "caption": "Concert lighting and live performance energy at TrueFest."
+  },
+  {
+    "id": "mekong-land-twilight",
+    "title": "Borey Mekong Land at Blue Hour",
+    "location": "Phnom Penh",
+    "year": "2026",
+    "category": "Aerial & Drone",
+    "featured": true,
+    "source": "/Volumes/Nak Backup/Project/ML/Gate MR/DJI_20260408182909_0356_D_MEKONGLAND.JPG",
+    "caption": "Twilight aerial frame of Borey Mekong Land's illuminated gateway during Khmer New Year campaign season."
+  },
+  {
+    "id": "bun-phum-trot-dance",
+    "title": "Bun Phum Mekong Land — Signature Trot Dance",
+    "location": "Phnom Penh",
+    "year": "2026",
+    "category": "Concerts & Events",
+    "featured": true,
+    "source": "/Volumes/Nak Backup/Project/Mekongland/Bun Phum ML/Trude Dance MC/TrudeDanceMC-74.jpg",
+    "caption": "Traditional Khmer Trot Dance performance conceptualized and produced for the 1st Edition Bun Phum Mekong Land KNY festival."
+  },
+  {
+    "id": "bun-phum-parade",
+    "title": "Bun Phum Mekong Land — Community Procession",
+    "location": "Phnom Penh",
+    "year": "2026",
+    "category": "Concerts & Events",
+    "featured": false,
+    "source": "/Volumes/Nak Backup/Project/Mekongland/Bun Phum ML/Trude Dance MC/TrudeDanceMC-49.jpg",
+    "caption": "Trot Dance troupe parading across Mekong Land's residential boulevards."
+  },
+  {
+    "id": "kratie-stupa-topdown",
+    "title": "Kratié Landmark — Top-Down Geometry",
+    "location": "Kratié Province",
+    "year": "2024",
+    "category": "Aerial & Drone",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/your_facebook_activity-2/posts/media/Kratie_2599225196908591/2599225600241884.jpg",
+    "caption": "Symmetrical nadir drone frame over Kratié's golden stupa plaza, captured for Visit Kratié."
+  },
+  {
+    "id": "ministerial-award-portrait",
+    "title": "Ministerial Certificate of Appreciation — Visit Kratié",
+    "location": "Phnom Penh",
+    "year": "2026",
+    "category": "Behind the Scenes",
+    "featured": false,
+    "excludeFromGallery": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/your_facebook_activity-2/posts/media/3235844436579994/3236850996479338.jpg",
+    "caption": "Receiving formal commendation from H.E. Huot Hak, Minister of Tourism, for Visit Kratié."
+  },
+  {
+    "id": "ministerial-stage-group",
+    "title": "Tourism Creators Honored at Ministry of Tourism",
+    "location": "Phnom Penh",
+    "year": "2026",
+    "category": "Behind the Scenes",
+    "featured": false,
+    "excludeFromGallery": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/your_facebook_activity-2/posts/media/3235844436579994/3235838209913950.jpg",
+    "caption": "On stage with Cambodian tourism content creators and leadership at the Ministry of Tourism Annual Conference."
+  },
+  {
+    "id": "ministerial-hall-wide",
+    "title": "Ministry of Tourism Annual Conference Plenary",
+    "location": "Phnom Penh",
+    "year": "2026",
+    "category": "Behind the Scenes",
+    "featured": false,
+    "excludeFromGallery": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/your_facebook_activity-2/posts/media/3235844436579994/3235837256580712.jpg",
+    "caption": "Over 2,000 delegates, diplomatic missions, and tourism partners at the 2025–2026 Ministry of Tourism Annual Conference."
+  },
+  {
+    "id": "bts-camera-rig",
+    "title": "On Set — Sangkran Magic Campaign Production",
+    "location": "Siem Reap",
+    "year": "2025",
+    "category": "Behind the Scenes",
+    "featured": false,
+    "excludeFromGallery": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/your_facebook_activity-2/posts/media/SangkranMagicCampaignBTSKiloTRAVEL_2913844798779961/2913865328777908.jpg",
+    "caption": "Behind the scenes dialing in camera framing during KiloTRAVEL's Sangkran Magic campaign."
+  },
+  {
+    "id": "tbong-khmum-fish-festival",
+    "title": "Traditional Fish-Catching Festival Aerial",
+    "location": "Tbong Khmum",
+    "year": "2025",
+    "category": "Aerial & Drone",
+    "featured": false,
+    "source": "/Volumes/Nak Backup/Project/Kilo/KiloTRAVEL/TBK and KT/FIsh TBK/DJI_20250201091130_0036_D_KILOTRAVEL.JPG",
+    "caption": "Top-down documentary aerial of hundreds of villagers gathering in the annual community fish-catching festival for KiloTRAVEL."
+  },
+  {
+    "id": "hat-team-lead",
+    "title": "Team Lead — Angkor Sangkranta Field Coordination",
+    "location": "Siem Reap",
+    "year": "2025",
+    "category": "Behind the Scenes",
+    "featured": false,
+    "excludeFromGallery": true,
+    "source": "/Volumes/Nak Backup/Back Up/Telegram Sorted/Images/Angkor Sangkran-94.jpg",
+    "caption": "On-site radio coordination and media team leadership at Angkor Sangkranta."
+  },
+  {
+    "id": "hat-event-organizer",
+    "title": "Event Organizer — On-Site Venue Production",
+    "location": "Cambodia",
+    "year": "2025",
+    "category": "Behind the Scenes",
+    "featured": false,
+    "excludeFromGallery": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/your_facebook_activity/posts/media/Profilepictures_323349531162847/3477290812435354.jpg",
+    "caption": "Overseeing on-ground logistics and event production setup."
+  },
+  {
+    "id": "hat-drone-pilot",
+    "title": "Drone Pilot — Field Flight Operations",
+    "location": "Cambodia",
+    "year": "2025",
+    "category": "Behind the Scenes",
+    "featured": false,
+    "excludeFromGallery": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/your_facebook_activity-2/posts/media/Profilepictures_323349531162847/3464505380380564.jpg",
+    "caption": "Piloting aerial cinema flights on location across Cambodia."
+  },
+  {
+    "id": "hat-cameraman",
+    "title": "Cameraman — Cinema Rig Operations",
+    "location": "Cambodia",
+    "year": "2025",
+    "category": "Behind the Scenes",
+    "featured": false,
+    "excludeFromGallery": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/your_facebook_activity/posts/media/Profilepictures_323349531162847/3420819941415775.jpg",
+    "caption": "Hands-on cinema camera and tripod operation on location."
+  },
+  {
+    "id": "angkor-hanuman-sunset",
+    "title": "Angkor Sangkranta — Golden Hour Through Hanuman",
+    "location": "Siem Reap",
+    "year": "2025",
+    "category": "Heritage & Culture",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/your_facebook_activity-2/posts/media/2025AngkorSangkranta_2901218973375877/2901219086709199.jpg",
+    "caption": "Sunset starburst aligned precisely inside the monumental Hanuman mask at 2025 Angkor Sangkranta."
+  }
+]
