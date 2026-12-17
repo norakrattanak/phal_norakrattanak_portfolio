@@ -1,20 +1,22 @@
 import type { Metadata } from "next";
-import { Award, Briefcase, GraduationCap, ShieldCheck } from "lucide-react";
+import { Award, BookOpen, Briefcase, GraduationCap, ShieldCheck, Users } from "lucide-react";
 import { PROFILE } from "@/data/profile";
 import {
   CERTIFICATIONS,
   EDUCATION,
+  ENGAGEMENTS,
   EXPERIENCE_ROLES,
   LANGUAGES,
   MINISTERIAL_RECOGNITION,
   SKILL_GROUPS,
+  TRAINING,
 } from "@/data/experience";
 import { getMediaById } from "@/data/gallery";
 
 export const metadata: Metadata = {
   title: "Experience & Credentials",
   description:
-    "Career timeline, five roles, Ministerial Recognition by H.E. Huot Hak, and six global marketing & AI certifications of Phal Norakrattanak.",
+    "Career timeline since 2020, Ministerial Recognition by H.E. Huot Hak, organizing & volunteer engagements, training, and global marketing & AI certifications of Phal Norakrattanak.",
 };
 
 export default function ExperiencePage() {
@@ -169,7 +171,7 @@ export default function ExperiencePage() {
           </span>
           <div>
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--accent-bright)]">
-              2021 – Present
+              2020 – Present
             </p>
             <h2 className="display-lg text-3xl uppercase sm:text-4xl">
               Professional <span className="text-[var(--accent)]">Experience</span>
@@ -210,6 +212,75 @@ export default function ExperiencePage() {
               </ul>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* ENGAGEMENTS + TRAINING */}
+      <section className="mt-20 border-t border-[var(--border)] pt-16">
+        <div className="grid gap-10 lg:grid-cols-2">
+          <div>
+            <div className="mb-6 flex items-center gap-3">
+              <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[var(--accent-soft)] text-[var(--accent-bright)]">
+                <Users className="h-5 w-5" />
+              </span>
+              <div>
+                <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--accent-bright)]">
+                  Organizing &amp; Volunteering
+                </p>
+                <h2 className="display-md text-2xl uppercase sm:text-3xl">
+                  Selected Engagements
+                </h2>
+              </div>
+            </div>
+            <div className="studio-card rounded-3xl p-6">
+              {ENGAGEMENTS.map((e) => (
+                <div
+                  key={e.title}
+                  className="grid grid-cols-[3.5rem_1fr] gap-3 border-b border-[var(--border)] py-3.5 first:pt-0 last:border-b-0 last:pb-0"
+                >
+                  <span className="font-mono text-xs font-semibold text-[var(--accent-bright)]">
+                    {e.year}
+                  </span>
+                  <div className="min-w-0">
+                    <p className="text-sm font-bold leading-snug text-[var(--fg)]">{e.title}</p>
+                    <p className="mt-0.5 text-xs text-[var(--fg-muted)]">{e.role}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <div className="mb-6 flex items-center gap-3">
+              <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[var(--accent-soft)] text-[var(--accent-bright)]">
+                <BookOpen className="h-5 w-5" />
+              </span>
+              <div>
+                <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--accent-bright)]">
+                  Short Courses &amp; Internships
+                </p>
+                <h2 className="display-md text-2xl uppercase sm:text-3xl">
+                  Training ({TRAINING.length})
+                </h2>
+              </div>
+            </div>
+            <div className="studio-card rounded-3xl p-6">
+              {TRAINING.map((t) => (
+                <div
+                  key={t.title}
+                  className="grid grid-cols-[3.5rem_1fr] gap-3 border-b border-[var(--border)] py-3.5 first:pt-0 last:border-b-0 last:pb-0"
+                >
+                  <span className="font-mono text-xs font-semibold text-[var(--accent-bright)]">
+                    {t.year}
+                  </span>
+                  <div className="min-w-0">
+                    <p className="text-sm font-bold leading-snug text-[var(--fg)]">{t.title}</p>
+                    <p className="mt-0.5 text-xs text-[var(--fg-muted)]">{t.provider}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 

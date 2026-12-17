@@ -41,6 +41,16 @@ export const EXPERIENCE_ROLES: ExperienceRole[] = [
     ],
   },
   {
+    role: "Content Manager & Graphic Designer",
+    organization: "The Enknow",
+    period: "2024 – Present",
+    track: "Editorial · Content Strategy · Design",
+    highlights: [
+      "Head content management for The Enknow, a Khmer tech & digital-lifestyle media page — planning, editing, and publishing articles and posts.",
+      "Design the page’s graphics and visual identity across articles and social posts.",
+    ],
+  },
+  {
     role: "Content Creator – Media Team Lead",
     organization: "Cambodia Bonding Concert by Cambodia Beer",
     period: "2024 – 2025",
@@ -71,13 +81,34 @@ export const EXPERIENCE_ROLES: ExperienceRole[] = [
     ],
   },
   {
-    role: "Social Media / Content Manager",
-    organization: "ASEAN Center for Digital Education",
-    period: "2021 – 2023",
-    track: "Content Management · Education",
+    role: "Official Photo Producer — SEA Games 2023 Ceremonies",
+    organization: "ABA Bank",
+    period: "2023",
+    track: "Event Photography · Sponsor Coverage",
     highlights: [
-      "Led and produced multimedia content spanning educational video and poster design.",
-      "Managed official social channels and daily community moderation.",
+      "Produced official ceremony photography for ABA Bank during the 32nd SEA Games hosted in Cambodia.",
+      "Delivered fast-turnaround, brand-ready imagery for sponsor channels from Morodok Techo National Stadium.",
+    ],
+  },
+  {
+    role: "Social Media / Content Manager",
+    organization: "ASEAN Center for Digital Education (CDDE)",
+    period: "2021 – 2023",
+    track: "Content Management · Education · Events",
+    highlights: [
+      "Led and produced multimedia content spanning educational video and poster design; managed official social channels and daily moderation.",
+      "Headed the organizing & promotion team for the national short-video contest “Digital Education in Cambodia” (2023).",
+      "Organizing & promotion team for the “Science, Technology & Digital Education” showcase (2023) and the inauguration of the ASEAN Center for Digital Education (2022).",
+      "Technical lead for a published children’s art anthology on digital education, science, and ASEAN cooperation (2022).",
+    ],
+  },
+  {
+    role: "Photo & Video Producer",
+    organization: "Cambodian Jet Ski Federation",
+    period: "2022",
+    track: "Sports Production · National Events",
+    highlights: [
+      "Produced photo and video coverage of the federation’s national jet-ski sporting event.",
     ],
   },
   {
@@ -90,6 +121,78 @@ export const EXPERIENCE_ROLES: ExperienceRole[] = [
       "Managed club social channels and supporter community moderation.",
     ],
   },
+  {
+    role: "Graphic Designer",
+    organization: "Cambodia Green Will",
+    period: "2021",
+    track: "Design · Environmental Advocacy",
+    highlights: [
+      "Designed visuals and social graphics for Cambodia Green Will’s environmental campaigns.",
+    ],
+  },
+  {
+    role: "Digital Marketing Officer & Photographer",
+    organization: "Kirirom Institute of Technology (KIT)",
+    period: "2020 – 2022",
+    track: "Digital Marketing · Photography · Education",
+    highlights: [
+      "Handled digital marketing and photography for the institute while studying there — covering campus life, events, and social content.",
+    ],
+  },
+];
+
+export interface EngagementItem {
+  year: string;
+  title: string;
+  role: string;
+}
+
+/** Project-based organizing, volunteering and leadership engagements. */
+export const ENGAGEMENTS: EngagementItem[] = [
+  {
+    year: "2023",
+    title: "Angkor Sangkranta Parade — “Dreams & Hope”",
+    role: "Organizing & Promotion Team",
+  },
+  {
+    year: "2023",
+    title: "“Digital Education in Cambodia” Short-Video Contest",
+    role: "Head of Organizing & Promotion",
+  },
+  {
+    year: "2022",
+    title: "Inauguration of the ASEAN Center for Digital Education",
+    role: "Organizing & Promotion Team",
+  },
+  {
+    year: "2022",
+    title: "University Experience Talk — Bos Khnor High School",
+    role: "Youth Volunteer Speaker",
+  },
+  {
+    year: "2019",
+    title: "Khmer New Year Festival — Sela Veti Keat Chhun High School",
+    role: "Program Manager",
+  },
+];
+
+export interface TrainingItem {
+  year: string;
+  title: string;
+  provider: string;
+}
+
+/** Short courses, bootcamps and internships. */
+export const TRAINING: TrainingItem[] = [
+  { year: "2022", title: "Sports Photography Masterclass", provider: "Sony Cambodia · Kim Sovanna" },
+  { year: "2022", title: "“Photography First” Internship", provider: "Fujifilm" },
+  { year: "2022", title: "Problem Solving (Basic & Intermediate)", provider: "HackerRank" },
+  { year: "2021", title: "Sports Journalism — SEA Games Preparation", provider: "SEA Games 2023 Media Preparation" },
+  { year: "2021", title: "Python (Basic & Intermediate)", provider: "HackerRank" },
+  { year: "2021", title: "10-Week Business Incubation Program", provider: "Techo Startup Center" },
+  { year: "2020", title: "Website Building Course", provider: "ASEAN Foundation" },
+  { year: "2020", title: "Angkor 500 Business Training Program", provider: "Angkor 500" },
+  { year: "2020", title: "Digital Marketing Course", provider: "WACA Japan" },
 ];
 
 export const MINISTERIAL_RECOGNITION = {

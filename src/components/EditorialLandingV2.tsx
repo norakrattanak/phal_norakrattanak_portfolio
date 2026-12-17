@@ -1,10 +1,12 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import {
   ArrowDown,
   ArrowRight,
   ArrowUpRight,
+  BookHeart,
   ChevronLeft,
   ChevronRight,
   Mail,
@@ -1172,6 +1174,17 @@ export function EditorialLandingV2({
               <span>visitkratie.info</span>
               <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
+          </div>
+
+          <div className="mt-8 flex justify-center">
+            <Link
+              href="/diary/"
+              className="group inline-flex items-center gap-2 rounded-full border border-[var(--accent-border)] bg-[var(--accent-soft)] px-5 py-2.5 text-xs font-semibold text-[var(--accent-bright)] transition-colors hover:bg-[var(--accent)] hover:text-white sm:text-sm"
+            >
+              <BookHeart className="h-4 w-4" />
+              <span>Read My Diary · Milestones &amp; Big Events</span>
+              <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+            </Link>
           </div>
 
           <p className="mt-10 inline-flex items-center gap-1.5 text-xs text-[var(--fg-faint)]">

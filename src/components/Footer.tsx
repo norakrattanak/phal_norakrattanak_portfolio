@@ -1,4 +1,5 @@
-import { ArrowUpRight, Mail, MapPin, Phone, Send } from "lucide-react";
+import Link from "next/link";
+import { ArrowUpRight, BookHeart, Mail, MapPin, Phone, Send } from "lucide-react";
 import { PROFILE } from "@/data/profile";
 import { CopyEmailButton } from "./CopyEmailButton";
 
@@ -113,9 +114,18 @@ export function Footer() {
             <span>·</span>
             <span className="khmer-text">{PROFILE.khmerName}</span>
           </div>
-          <div className="flex items-center gap-1.5">
-            <MapPin className="h-3.5 w-3.5" />
-            <span>{PROFILE.location}</span>
+          <div className="flex flex-wrap items-center gap-4">
+            <Link
+              href="/diary/"
+              className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--bg-elevated)] px-3.5 py-1.5 text-xs font-semibold text-[var(--fg-muted)] transition-colors hover:border-[var(--accent-border)] hover:text-[var(--accent-bright)]"
+            >
+              <BookHeart className="h-3.5 w-3.5" />
+              My Diary · Milestones
+            </Link>
+            <span className="flex items-center gap-1.5">
+              <MapPin className="h-3.5 w-3.5" />
+              <span>{PROFILE.location}</span>
+            </span>
           </div>
         </div>
       </div>
