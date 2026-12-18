@@ -19,10 +19,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: "22"
           cache: npm
@@ -33,16 +33,29 @@ jobs:
       - name: Build static export
         run: npm run build
 
-      - name: Sync out/ to Hostinger via FTP
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.HOSTINGER_FTP_SERVER }}
-          username: ${{ secrets.HOSTINGER_FTP_USERNAME }}
-          password: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
-          protocol: ftps
-          security: loose
-          timeout: 180000
-          local-dir: ./out/
-          # Hostinger's main FTP account starts directly inside public_html/.
-          # If your FTP account starts one level above, change this to ./public_html/
-          server-dir: ./
+      - name: Install lftp
+        run: sudo apt-get update && sudo apt-get install -y lftp
+
+      - name: Sync out/ to Hostinger via lftp
+        env:
+          FTP_SERVER: ${{ secrets.HOSTINGER_FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.HOSTINGER_FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
+        run: |
+          FTP_HOST="${FTP_SERVER#ftp://}"
+          lftp -c "
+            set cmd:fail-exit true;
+            set ssl:verify-certificate no;
+            set ftp:ssl-allow true;
+            set ftp:passive-mode true;
+            set net:timeout 30;
+            set net:max-retries 5;
+            set net:reconnect-interval-base 5;
+            open --env-password -u \"$FTP_USERNAME\" \"$FTP_HOST\";
+            mirror --reverse --delete --continue --verbose --parallel=2 \
+              --exclude-glob .htaccess \
+              --exclude-glob .well-known/ \
+              --exclude-glob .well-known/** \
+              ./out/ ./;
+            bye
+          "
