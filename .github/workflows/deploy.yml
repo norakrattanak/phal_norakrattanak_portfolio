@@ -44,15 +44,20 @@ jobs:
         run: |
           FTP_HOST="${FTP_SERVER#ftp://}"
           lftp -c "
+            debug 3;
             set cmd:fail-exit true;
             set ssl:verify-certificate no;
             set ftp:ssl-allow true;
+            set ftp:ssl-protect-data no;
+            set ftp:ssl-protect-list no;
             set ftp:passive-mode true;
-            set net:timeout 30;
-            set net:max-retries 5;
-            set net:reconnect-interval-base 5;
+            set ftp:use-epsv no;
+            set net:timeout 15;
+            set net:max-retries 2;
+            set net:reconnect-interval-base 3;
             open --env-password -u \"$FTP_USERNAME\" \"$FTP_HOST\";
-            mirror --reverse --delete --continue --verbose --parallel=2 \
+            ls;
+            mirror --reverse --delete --continue --verbose --parallel=1 \
               --exclude-glob .htaccess \
               --exclude-glob .well-known/ \
               --exclude-glob .well-known/** \
