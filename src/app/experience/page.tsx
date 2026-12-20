@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   title: "Experience & Credentials",
   description:
     "Career timeline since 2020, Ministerial Recognition by H.E. Huot Hak, organizing & volunteer engagements, training, and global marketing & AI certifications of Phal Norakrattanak.",
+  alternates: { canonical: "/experience/" },
 };
 
 export default function ExperiencePage() {

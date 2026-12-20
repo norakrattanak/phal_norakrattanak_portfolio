@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Photography & Aerial Gallery",
   description:
     "Curated aerial drone photography, national cultural festivals, Cambodian heritage, and sports frames by Phal Norakrattanak.",
+  alternates: { canonical: "/gallery/" },
 };
 
 export default function GalleryPage() {

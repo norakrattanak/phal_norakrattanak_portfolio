@@ -31,6 +31,12 @@ const mono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://phalnorakrattanak.com"),
+  alternates: {
+    canonical: "/",
+    types: {
+      "text/markdown": "/index.md",
+    },
+  },
   title: {
     default: `${PROFILE.name} (${PROFILE.khmerName}) — ${PROFILE.headlineRole}`,
     template: `%s · ${PROFILE.name}`,
@@ -69,39 +75,135 @@ export const metadata: Metadata = {
   },
 };
 
-const PERSON_JSON_LD = {
+const SITE_URL = "https://phalnorakrattanak.com";
+const SAME_AS_PROFILES = [
+  "https://github.com/norakrattanak",
+  PROFILE.contact.visitKratieUrl,
+  PROFILE.contact.telegramHref,
+];
+
+const STRUCTURED_DATA_GRAPH = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  name: PROFILE.name,
-  alternateName: PROFILE.khmerName,
-  jobTitle: PROFILE.headlineRole,
-  description: PROFILE.heroLead,
-  email: `mailto:${PROFILE.contact.email}`,
-  telephone: PROFILE.contact.phoneDisplay,
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Phnom Penh",
-    addressCountry: "KH",
-  },
-  worksFor: {
-    "@type": "Organization",
-    name: PROFILE.currentOrg,
-  },
-  founder: {
-    "@type": "Organization",
-    name: "Visit Kratié",
-    url: PROFILE.contact.visitKratieUrl,
-  },
-  award:
-    "Ministerial Recognition by H.E. Huot Hak, Minister of Tourism of Cambodia (2026)",
-  knowsAbout: [
-    "Digital Marketing Strategy",
-    "Campaign Coordination",
-    "Event Organization",
-    "Generative AI for Marketing",
-    "Video Production",
-    "Drone Cinematography",
-    "Social Media Management",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: `${PROFILE.name} — Portfolio`,
+      alternateName: PROFILE.khmerName,
+      description: PROFILE.heroLead,
+      inLanguage: ["en", "km"],
+      publisher: { "@id": `${SITE_URL}/#organization` },
+      author: { "@id": `${SITE_URL}/#person` },
+    },
+    {
+      "@type": "Person",
+      "@id": `${SITE_URL}/#person`,
+      name: PROFILE.name,
+      alternateName: PROFILE.khmerName,
+      url: SITE_URL,
+      image: `${SITE_URL}/media/full/mekong-land-twilight.webp`,
+      jobTitle: PROFILE.headlineRole,
+      description: PROFILE.heroLead,
+      email: `mailto:${PROFILE.contact.email}`,
+      telephone: PROFILE.contact.phoneDisplay,
+      sameAs: SAME_AS_PROFILES,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Phnom Penh",
+        addressCountry: "KH",
+      },
+      worksFor: {
+        "@type": "Organization",
+        name: PROFILE.currentOrg,
+      },
+      founder: { "@id": `${SITE_URL}/#organization` },
+      award:
+        "Ministerial Recognition by H.E. Huot Hak, Minister of Tourism of Cambodia (2026)",
+      knowsAbout: [
+        "Digital Marketing Strategy",
+        "Campaign Coordination",
+        "Event Organization",
+        "Generative AI for Marketing",
+        "Video Production",
+        "Drone Cinematography",
+        "Social Media Management",
+      ],
+    },
+    {
+      "@type": ["Organization", "ProfessionalService"],
+      "@id": `${SITE_URL}/#organization`,
+      name: "Phal Norakrattanak Studio & Visit Kratié",
+      alternateName: "ទស្សនាខេត្តក្រចេះ · Phal Norakrattanak Creative Practice",
+      url: SITE_URL,
+      logo: `${SITE_URL}/media/full/mekong-land-twilight.webp`,
+      image: `${SITE_URL}/media/full/mekong-land-twilight.webp`,
+      description:
+        "Independent marketing strategy, live event activation, commercial video production, and aerial drone cinematography practice in Phnom Penh, Cambodia, alongside the Visit Kratié bilingual tourism platform.",
+      founder: { "@id": `${SITE_URL}/#person` },
+      email: `mailto:${PROFILE.contact.email}`,
+      telephone: PROFILE.contact.phoneDisplay,
+      sameAs: SAME_AS_PROFILES,
+      areaServed: {
+        "@type": "Country",
+        name: "Cambodia",
+      },
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Phnom Penh",
+        addressCountry: "KH",
+      },
+      contactPoint: [
+        {
+          "@type": "ContactPoint",
+          contactType: "business inquiries",
+          email: PROFILE.contact.email,
+          telephone: PROFILE.contact.phoneDisplay,
+          availableLanguage: ["English", "Khmer"],
+        },
+      ],
+    },
+    ...PROFILE.capabilities.map((cap, idx) => ({
+      "@type": "Service",
+      "@id": `${SITE_URL}/#service-${idx + 1}`,
+      name: cap.title,
+      description: cap.summary,
+      provider: { "@id": `${SITE_URL}/#organization` },
+      areaServed: {
+        "@type": "Country",
+        name: "Cambodia",
+      },
+    })),
+    {
+      "@type": "FAQPage",
+      "@id": `${SITE_URL}/#faq`,
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What services does Phal Norakrattanak offer?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Phal Norakrattanak provides campaign coordination, live event activations, strategic social media growth, Generative AI marketing workflows, commercial video production, photography, and aerial drone cinematography across Cambodia.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Where is Phal Norakrattanak based?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Phal Norakrattanak is based in Phnom Penh, Cambodia, and covers regional campaigns and productions across 14+ Cambodian provinces including Kratié and Siem Reap.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How can I contact Phal Norakrattanak for collaborations or bookings?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `You can reach Phal Norakrattanak directly via email at ${PROFILE.contact.email}, by phone or Telegram at ${PROFILE.contact.phoneDisplay}, or through the Contact page at ${SITE_URL}/contact/.`,
+          },
+        },
+      ],
+    },
   ],
 };
 
@@ -133,7 +235,9 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(PERSON_JSON_LD) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(STRUCTURED_DATA_GRAPH),
+          }}
         />
       </head>
       <body className="min-h-screen antialiased">

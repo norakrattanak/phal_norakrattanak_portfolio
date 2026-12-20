@@ -116,6 +116,30 @@ export function Footer() {
           </div>
           <div className="flex flex-wrap items-center gap-4">
             <Link
+              href="/about/"
+              className="hover:text-[var(--fg)] transition-colors"
+            >
+              About
+            </Link>
+            <Link
+              href="/contact/"
+              className="hover:text-[var(--fg)] transition-colors"
+            >
+              Contact
+            </Link>
+            <Link
+              href="/terms/"
+              className="hover:text-[var(--fg)] transition-colors"
+            >
+              Terms
+            </Link>
+            <Link
+              href="/privacy/"
+              className="hover:text-[var(--fg)] transition-colors"
+            >
+              Privacy
+            </Link>
+            <Link
               href="/diary/"
               className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--bg-elevated)] px-3.5 py-1.5 text-xs font-semibold text-[var(--fg-muted)] transition-colors hover:border-[var(--accent-border)] hover:text-[var(--accent-bright)]"
             >

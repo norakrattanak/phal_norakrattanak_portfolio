@@ -1191,6 +1191,30 @@ export function EditorialLandingV2({
             <MapPin className="h-3.5 w-3.5" />
             <span>{PROFILE.location}</span>
           </p>
+
+          <nav
+            aria-label="Site and legal links"
+            className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-[var(--fg-faint)]"
+          >
+            <Link href="/about/" className="hover:text-[var(--fg)] transition-colors">
+              About
+            </Link>
+            <Link href="/work/" className="hover:text-[var(--fg)] transition-colors">
+              Work
+            </Link>
+            <Link href="/experience/" className="hover:text-[var(--fg)] transition-colors">
+              Experience
+            </Link>
+            <Link href="/contact/" className="hover:text-[var(--fg)] transition-colors">
+              Contact
+            </Link>
+            <Link href="/terms/" className="hover:text-[var(--fg)] transition-colors">
+              Terms
+            </Link>
+            <Link href="/privacy/" className="hover:text-[var(--fg)] transition-colors">
+              Privacy
+            </Link>
+          </nav>
         </section>
       </div>
 

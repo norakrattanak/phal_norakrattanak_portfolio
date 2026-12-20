@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Work & Case Studies",
   description:
     "Selected marketing campaigns, community festivals, live event coverage, and aerial/visual productions by Phal Norakrattanak.",
+  alternates: { canonical: "/work/" },
 };
 
 export default function WorkPage() {

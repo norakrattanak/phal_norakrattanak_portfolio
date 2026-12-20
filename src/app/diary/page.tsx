@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Diary · Milestones & Big Events",
   description:
     "A personal diary of milestones, awards, big events and productions Phal Norakrattanak (ផល នរៈរតនៈ) has joined and achieved — year by year.",
+  alternates: { canonical: "/diary/" },
 };
 
 export default function DiaryPage() {

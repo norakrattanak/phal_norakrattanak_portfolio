@@ -1,0 +1,60 @@
+{
+  "name": "phal-norakrattanak-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio of Phal Norakrattanak — Senior Marketing Officer, Campaign Strategist, Event Organizer, and Multimedia & Drone Producer in Phnom Penh, Cambodia. Exposes read-only WebMCP tools in the browser and machine-readable Markdown/llms.txt resources.",
+  "endpoint": "https://phalnorakrattanak.com/",
+  "documentationUrl": "https://phalnorakrattanak.com/llms.txt",
+  "serverInfo": {
+    "name": "phal-norakrattanak-portfolio",
+    "title": "Phal Norakrattanak Portfolio",
+    "version": "1.0.0"
+  },
+  "transport": {
+    "type": "webmcp",
+    "url": "https://phalnorakrattanak.com/"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_profile",
+      "description": "Get structured biography, role, metrics, capabilities, and direct contact details for Phal Norakrattanak."
+    },
+    {
+      "name": "list_projects",
+      "description": "List featured marketing campaigns, event activations, and production case studies."
+    },
+    {
+      "name": "list_videos",
+      "description": "List commercial films, documentaries, and 9:16 vertical reels with preview links."
+    },
+    {
+      "name": "list_experience",
+      "description": "List career roles, education, certifications, and Ministerial Recognition."
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://phalnorakrattanak.com/llms.txt",
+      "name": "llms.txt",
+      "mimeType": "text/plain"
+    },
+    {
+      "uri": "https://phalnorakrattanak.com/index.md",
+      "name": "Homepage Markdown",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://phalnorakrattanak.com/sitemap.xml",
+      "name": "XML Sitemap",
+      "mimeType": "application/xml"
+    }
+  ]
+}

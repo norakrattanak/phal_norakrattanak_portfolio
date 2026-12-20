@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { Navbar } from "./Navbar";
 import { Footer } from "./Footer";
+import { WebMcpTools } from "./WebMcpTools";
 
 export function LayoutChrome({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() || "/";
@@ -11,6 +12,7 @@ export function LayoutChrome({ children }: { children: React.ReactNode }) {
 
   return (
     <>
+      <WebMcpTools />
       {!isOnePage && <Navbar />}
       <main>{children}</main>
       {!isOnePage && <Footer />}

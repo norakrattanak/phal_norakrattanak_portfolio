@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Editorial Landing (Option B)",
   description:
     "Single-page deck-inspired portfolio of Phal Norakrattanak (ផល នរៈរតនៈ) — Senior Marketing Officer, Campaign Strategist, and Multimedia Producer.",
+  alternates: { canonical: "/" },
 };
 
 export default function EditorialV2Page() {
