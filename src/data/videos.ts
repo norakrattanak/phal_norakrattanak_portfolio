@@ -107,6 +107,15 @@ export const DRIVE_VIDEOS: DriveVideo[] = [
     format: "film",
     fallbackThumbId: "drive-smile-7",
   },
+  {
+    id: "wifi-garden",
+    fileId: "1pdO5ndwO3xxPsrNJcMpvSHixyTiqy17L",
+    title: "Wifi Garden — Commercial Film",
+    client: "Wifi Garden",
+    category: "Brand Commercial · Campaign",
+    format: "film",
+    fallbackThumbId: "drive-phnom-penh",
+  },
 
   // 9:16 Vertical Social Reels
   // Temporarily hidden:

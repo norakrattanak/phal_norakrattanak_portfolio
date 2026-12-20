@@ -135,7 +135,7 @@ export function VideoShowcase({ mediaById }: VideoShowcaseProps) {
         <div className="space-y-5">
           <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-[0.18em] text-[var(--accent-bright)]">
             <Film className="h-3.5 w-3.5" />
-            <span>Commercials, Campaigns &amp; Documentaries (16:9)</span>
+            <span>Commercials, Campaigns &amp; Documentaries</span>
           </div>
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
