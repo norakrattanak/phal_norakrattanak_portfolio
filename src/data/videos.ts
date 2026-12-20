@@ -118,42 +118,11 @@ export const DRIVE_VIDEOS: DriveVideo[] = [
   },
 
   // 9:16 Vertical Social Reels
-  {
-    id: "tiktok-ml-newyear",
-    fileId: "1ofqVMxHp1RsViwRwd19FwynFSiXRKuKX",
-    title: "Mekong Land — New Year Vertical Reel",
-    client: "Borey Mekong Land",
-    category: "Short-Form · TikTok/Reels",
-    format: "reel",
-    fallbackThumbId: "bun-phum-trot-dance",
-  },
-  {
-    id: "tiktok-ml-dreamhome",
-    fileId: "1h_LcwqLHUIdOKCYFOjvurrGn2WyM9Qoz",
-    title: "Mekong Land — Dream Home Reel",
-    client: "Borey Mekong Land",
-    category: "Short-Form · Property",
-    format: "reel",
-    fallbackThumbId: "mekong-land-twilight",
-  },
-  {
-    id: "tiktok-ml-bacii",
-    fileId: "1OQM95amHWZWL6lMOmefZUzWc9mHr-lf2",
-    title: "Mekong Land — Bac II Campaign Reel",
-    client: "Borey Mekong Land",
-    category: "Short-Form · Community",
-    format: "reel",
-    fallbackThumbId: "bun-phum-parade",
-  },
-  {
-    id: "tiktok-ml-promo",
-    fileId: "1D_i1N2dz_TtfVWLEyg1HQKCBMMqA3Q0-",
-    title: "Mekong Land — Brand Promo Reel",
-    client: "Borey Mekong Land",
-    category: "Short-Form · Real Estate",
-    format: "reel",
-    fallbackThumbId: "drive-celebrating-17",
-  },
+  // Temporarily hidden:
+  // - tiktok-ml-newyear (Mekong Land — New Year Vertical Reel)
+  // - tiktok-ml-dreamhome (Mekong Land — Dream Home Reel)
+  // - tiktok-ml-bacii (Mekong Land — Bac II Campaign Reel)
+  // - tiktok-ml-promo (Mekong Land — Brand Promo Reel)
   {
     id: "tube-avocado-launch",
     fileId: "1AIBfFsk9zsdmjKwSLG6ajhXnjzLKL1iC",
