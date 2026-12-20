@@ -53,15 +53,6 @@ export const DRIVE_VIDEOS: DriveVideo[] = [
     fallbackThumbId: "drive-celebrating-20",
   },
   {
-    id: "tube-koh-norea",
-    fileId: "1zYYRXAN_2umgqSwu66Q9PCvb6E8bKxSt",
-    title: "Tube Coffee — Koh Norea Feature",
-    client: "Tube Coffee",
-    category: "F&B · Brand Commercial",
-    format: "film",
-    fallbackThumbId: "drive-phnom-penh",
-  },
-  {
     id: "jak-kompey-cine",
     fileId: "1FS4jFgwtZWGbRsfbHDZtbVSYFYBfN7BA",
     title: "Jak Kompey — Cinematic Short",
@@ -123,6 +114,15 @@ export const DRIVE_VIDEOS: DriveVideo[] = [
   // - tiktok-ml-dreamhome (Mekong Land — Dream Home Reel)
   // - tiktok-ml-bacii (Mekong Land — Bac II Campaign Reel)
   // - tiktok-ml-promo (Mekong Land — Brand Promo Reel)
+  {
+    id: "tube-koh-norea",
+    fileId: "1zYYRXAN_2umgqSwu66Q9PCvb6E8bKxSt",
+    title: "Tube Coffee — Koh Norea Feature",
+    client: "Tube Coffee",
+    category: "F&B · Brand Commercial",
+    format: "reel",
+    fallbackThumbId: "drive-phnom-penh",
+  },
   {
     id: "tube-avocado-launch",
     fileId: "1AIBfFsk9zsdmjKwSLG6ajhXnjzLKL1iC",
