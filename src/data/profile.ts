@@ -21,7 +21,7 @@ export const PROFILE = {
   name: "Phal Norakrattanak",
   shortName: "Rattanak",
   khmerName: "ផល នរៈរតនៈ",
-  headlineRole: "Senior Marketing Officer & Campaign Strategist",
+  headlineRole: "Marketing Professional",
   secondaryRole: "Multimedia Producer · Event Organizer · Drone Pilot",
   currentOrg: "Borey Mekong Land",
   location: "Phnom Penh, Cambodia",
@@ -31,7 +31,7 @@ export const PROFILE = {
   aboutIntro:
     "My journey from multimedia producer to strategic marketer was forged in fast-paced, high-stakes environments that demand leadership, adaptability, and data-driven decisions.",
   aboutParagraphs: [
-    "Currently serving as Senior Marketing Officer and Senior Video Producer at Borey Mekong Land, I pair corporate campaign strategy and event ideation with hands-on execution across camera operation, drone piloting, and post-production.",
+    "As a Marketing Professional and multimedia producer, I pair corporate campaign strategy and event ideation with hands-on execution across camera operation, drone piloting, and post-production.",
     "Beyond corporate real estate, I founded Visit Kratié (ទស្សនាខេត្តក្រចេះ)—a youth-led bilingual tourism platform and 10+ member creative team whose regional campaigns earned formal Ministerial Recognition from H.E. Huot Hak, Minister of Tourism.",
     "Backed by six digital marketing, management, and Generative AI credentials from Google, Meta, IBM, UIUC, and Johns Hopkins, I continuously evolve my craft to turn compelling visual stories into real-world impact.",
   ],

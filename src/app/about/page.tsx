@@ -7,7 +7,7 @@ import { MINISTERIAL_RECOGNITION } from "@/data/experience";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About Phal Norakrattanak (ផល នរៈរតនៈ) — Senior Marketing Officer at Borey Mekong Land, Founder of Visit Kratié, Event Organizer, and Multimedia & Drone Producer in Phnom Penh, Cambodia.",
+    "About Phal Norakrattanak (ផល នរៈរតនៈ) — Marketing Professional, Founder of Visit Kratié, Event Organizer, and Multimedia & Drone Producer in Phnom Penh, Cambodia.",
   alternates: {
     canonical: "/about/",
   },
@@ -27,9 +27,7 @@ export default function AboutPage() {
       </p>
       <p className="mt-2 inline-flex items-center gap-1.5 text-sm text-[var(--fg-faint)]">
         <MapPin className="h-4 w-4" />
-        <span>
-          {PROFILE.location} · Currently at {PROFILE.currentOrg}
-        </span>
+        <span>{PROFILE.location}</span>
       </p>
 
       {/* Bio */}

@@ -42,11 +42,11 @@ export const metadata: Metadata = {
     template: `%s · ${PROFILE.name}`,
   },
   description:
-    "Portfolio of Phal Norakrattanak (ផល នរៈរតនៈ) — Senior Marketing Officer at Borey Mekong Land, Campaign Strategist, Founder of Visit Kratié (visitkratie.info), Event Organizer, and Multimedia & Drone Producer in Phnom Penh, Cambodia.",
+    "Portfolio of Phal Norakrattanak (ផល នរៈរតនៈ) — Marketing Professional, Campaign Strategist, Founder of Visit Kratié (visitkratie.info), Event Organizer, and Multimedia & Drone Producer in Phnom Penh, Cambodia.",
   keywords: [
     "Phal Norakrattanak",
     "ផល នរៈរតនៈ",
-    "Senior Marketing Officer Cambodia",
+    "Marketing Professional Cambodia",
     "Borey Mekong Land",
     "Visit Kratie",
     "Campaign Strategist Phnom Penh",
@@ -112,10 +112,6 @@ const STRUCTURED_DATA_GRAPH = {
         "@type": "PostalAddress",
         addressLocality: "Phnom Penh",
         addressCountry: "KH",
-      },
-      worksFor: {
-        "@type": "Organization",
-        name: PROFILE.currentOrg,
       },
       founder: { "@id": `${SITE_URL}/#organization` },
       award:

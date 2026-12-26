@@ -1,7 +1,7 @@
 {
   "name": "phal-norakrattanak-portfolio",
   "version": "1.0.0",
-  "description": "Portfolio of Phal Norakrattanak — Senior Marketing Officer, Campaign Strategist, Event Organizer, and Multimedia & Drone Producer in Phnom Penh, Cambodia. Exposes read-only WebMCP tools in the browser and machine-readable Markdown/llms.txt resources.",
+  "description": "Portfolio of Phal Norakrattanak — Marketing Professional, Event Organizer, and Multimedia & Drone Producer in Phnom Penh, Cambodia. Exposes read-only WebMCP tools in the browser and machine-readable Markdown/llms.txt resources.",
   "endpoint": "https://phalnorakrattanak.com/",
   "documentationUrl": "https://phalnorakrattanak.com/llms.txt",
   "serverInfo": {

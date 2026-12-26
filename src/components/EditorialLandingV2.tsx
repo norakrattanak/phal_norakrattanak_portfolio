@@ -192,7 +192,7 @@ export function EditorialLandingV2({
             <div className="min-w-0 lg:col-span-7">
               <div className="inline-flex items-center gap-2.5 text-xs font-semibold tracking-wide text-[var(--fg-muted)]">
                 <span className="h-2 w-2 rounded-full bg-[var(--accent)]" />
-                <span>Senior Marketing Officer · Borey Mekong Land</span>
+                <span>Marketing Professional</span>
                 <span className="hidden text-[var(--fg-faint)] sm:inline">·</span>
                 <span className="khmer-text hidden text-[var(--fg-faint)] sm:inline">
                   {PROFILE.khmerName}
@@ -224,10 +224,9 @@ export function EditorialLandingV2({
                 </p>
                 <p>
                   Backed by digital marketing, management, and Generative AI credentials
-                  from Google, Meta, IBM, UIUC, and Johns Hopkins, I currently serve as
-                  Senior Marketing Officer at{" "}
+                  from Google, Meta, IBM, UIUC, and Johns Hopkins, I work as a{" "}
                   <strong className="font-semibold text-[var(--fg)]">
-                    Borey Mekong Land
+                    Marketing Professional
                   </strong>{" "}
                   and founded{" "}
                   <a
@@ -281,7 +280,7 @@ export function EditorialLandingV2({
                   {heroCutout && (
                     <img
                       src={heroCutout.full}
-                      alt="Phal Norakrattanak — Senior Marketing Officer & Multimedia Producer"
+                      alt="Phal Norakrattanak — Marketing Professional & Multimedia Producer"
                       className="relative z-10 mx-auto block h-auto w-full object-contain pt-3"
                     />
                   )}

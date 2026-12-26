@@ -50,7 +50,6 @@ export function WebMcpTools() {
           khmerName: PROFILE.khmerName,
           role: PROFILE.headlineRole,
           secondaryRole: PROFILE.secondaryRole,
-          organization: PROFILE.currentOrg,
           location: PROFILE.location,
           availability: PROFILE.availability,
           summary: PROFILE.heroLead,

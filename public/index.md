@@ -1,7 +1,7 @@
 # Phal Norakrattanak (ផល នរៈរតនៈ)
 
-**Senior Marketing Officer & Campaign Strategist** · Multimedia Producer · Event Organizer · Drone Pilot
-Phnom Penh, Cambodia · Currently at **Borey Mekong Land** · Founder of **[Visit Kratié](https://visitkratie.info)**
+**Marketing Professional** · Multimedia Producer · Event Organizer · Drone Pilot
+Phnom Penh, Cambodia · Founder of **[Visit Kratié](https://visitkratie.info)**
 
 > Translating creative visual execution into measurable business growth—bridging digital strategy, live event activations, AI workflows, and hands-on camera & drone production.
 
