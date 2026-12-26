@@ -203,7 +203,7 @@ export const MINISTERIAL_RECOGNITION = {
   summary:
     "Formally commended by H.E. Huot Hak, Minister of Tourism, for initiating and scaling the Visit Kratié (ទស្សនាខេត្តក្រចេះ) youth platform and contributing to national domestic and ecotourism promotion in front of 2,000+ delegates and diplomatic missions.",
   photoId: "ministerial-award-portrait",
-  secondaryPhotoId: "ministerial-hall-wide",
+  secondaryPhotoId: "ministerial-award-handover",
 };
 
 export const CERTIFICATIONS: CertificationItem[] = [

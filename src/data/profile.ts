@@ -115,7 +115,7 @@ export const PROFILE = {
     {
       role: "Digital Marketer",
       tagline: "Data-driven regional & real estate campaigns",
-      imageId: "ministerial-award-portrait",
+      imageId: "hat-digital-marketer",
     },
     {
       role: "Team Lead",

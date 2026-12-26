@@ -541,7 +541,7 @@ export function EditorialLandingV2({
               <div>
                 <div className="aspect-[4/4.6] overflow-hidden rounded-[24px] border border-[var(--border)]">
                   <img
-                    src={mediaById["ministerial-stage-group"].thumb}
+                    src={mediaById["media-production-collage"].thumb}
                     alt="End-to-End Media Production & Creative Direction"
                     className="h-full w-full object-cover"
                   />
@@ -603,9 +603,9 @@ export function EditorialLandingV2({
               <div>
                 <div className="aspect-[4/4.6] overflow-hidden rounded-[24px] border border-[var(--border)]">
                   <img
-                    src={mediaById["drive-khmer-dance"].thumb}
+                    src={mediaById["campaign-coordination-laptop"].thumb}
                     alt="Campaign Coordination & Digital Marketing Execution"
-                    className="h-full w-full object-cover"
+                    className="h-full w-full object-cover object-center"
                   />
                 </div>
                 <p className="mt-2.5 text-xs font-semibold text-[var(--fg-muted)]">
@@ -731,8 +731,8 @@ export function EditorialLandingV2({
                   className="group aspect-[21/9] overflow-hidden rounded-[24px] border border-[var(--border)] bg-[var(--bg-elevated)] cursor-pointer"
                 >
                   <img
-                    src={mediaById["mekong-land-twilight"].full}
-                    alt="Borey Mekong Land twilight aerial"
+                    src={mediaById["bun-phum-entrance-arch"].full}
+                    alt="Bun Phum Mekong Land bamboo entrance archway"
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                 </div>
