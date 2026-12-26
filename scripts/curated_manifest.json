@@ -418,5 +418,85 @@
     "featured": true,
     "source": "/Users/phalnorakrattanak/Desktop/Photo from Facebook/your_facebook_activity-2/posts/media/2025AngkorSangkranta_2901218973375877/2901219086709199.jpg",
     "caption": "Sunset starburst aligned precisely inside the monumental Hanuman mask at 2025 Angkor Sangkranta."
+  },
+  {
+    "id": "vannda-truefest-spotlight",
+    "title": "VannDa — TrueFest Spotlight",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Concerts & Events",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/Photo from Facebook/your_facebook_activity-2/posts/media/TrueFest_2397648240399622/2397652653732514.avif",
+    "caption": "VannDa commanding the TrueFest mainstage under electric cobalt and amber spotlights."
+  },
+  {
+    "id": "vannda-truefest-portrait",
+    "title": "VannDa — Backlit Stage Portrait",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Concerts & Events",
+    "featured": false,
+    "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/Photo from Facebook/your_facebook_activity-2/posts/media/TrueFest_2397648240399622/2397648907066222.avif",
+    "caption": "Warm backlit stage portrait of VannDa performing live at TrueFest."
+  },
+  {
+    "id": "vannda-truefest-crowd",
+    "title": "VannDa — Packed Arena Finale",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Concerts & Events",
+    "featured": false,
+    "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/Photo from Facebook/your_facebook_activity-2/posts/media/TrueFest_2397648240399622/2397653300399116.avif",
+    "caption": "VannDa posing onstage in front of a sold-out TrueFest crowd."
+  },
+  {
+    "id": "vannda-truefest-live",
+    "title": "VannDa — Mainstage Performance",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Concerts & Events",
+    "featured": false,
+    "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/Photo from Facebook/your_facebook_activity-2/posts/media/TrueFest_2397648240399622/2397652603732519.avif",
+    "caption": "Dynamic low-angle live performance frame of VannDa towering above the TrueFest crowd."
+  },
+  {
+    "id": "baramey-crew-truefest",
+    "title": "Vanthan & Norith (Baramey) — Live at TrueFest",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Concerts & Events",
+    "featured": false,
+    "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/Photo from Facebook/your_facebook_activity-2/posts/media/TrueFest_2397648240399622/2397652880399158.avif",
+    "caption": "Baramey artists Vanthan and Norith sharing an energetic stage moment at TrueFest."
+  },
+  {
+    "id": "gdevith-kun-khmer",
+    "title": "G-Devith — Kun Khmer Stadium Showcase",
+    "location": "Phnom Penh",
+    "year": "2022",
+    "category": "Concerts & Events",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/Photo from Facebook/your_facebook_activity/posts/media/Someofmyworkin2022_2286645421499905/2286751578155956.avif",
+    "caption": "G-Devith in traditional Kun Khmer attire framed against Cambodian national flags at Morodok Techo Stadium."
+  },
+  {
+    "id": "keisuke-honda-touchline",
+    "title": "Keisuke Honda — Cambodia National Team",
+    "location": "Phnom Penh",
+    "year": "2022",
+    "category": "Sports & Football",
+    "featured": true,
+    "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/Photo from Facebook/your_facebook_activity/posts/media/Mobileuploads_528820973949034/2019610178203432.avif",
+    "caption": "Former Japan & AC Milan star Keisuke Honda directing the Cambodia National Team from the touchline."
+  },
+  {
+    "id": "prak-monyudom-action",
+    "title": "Prak Monyudom — Matchday Action",
+    "location": "Cambodia",
+    "year": "2022",
+    "category": "Sports & Football",
+    "featured": false,
+    "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/Photo from Facebook/your_facebook_activity-2/posts/media/Mobileuploads_528820973949034/2168468573317591.avif",
+    "caption": "Cambodia National Team and Preah Khan Reach Svay Rieng FC star Prak Monyudom in matchday action."
   }
 ]
