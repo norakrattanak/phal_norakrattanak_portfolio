@@ -1,0 +1,31 @@
+# Phal Norakrattanak (ផល នរៈរតនៈ)
+
+> Marketing Professional, Founder of Visit Kratié (visitkratie.info), Event Organizer, and Multimedia & Drone Producer based in Phnom Penh, Cambodia.
+
+## Key Pages
+- [Home](https://phalnorakrattanak.com/): Editorial portfolio overview, featured campaigns, showreel, and capabilities.
+- [About](https://phalnorakrattanak.com/about/): Biography, five hats, core capabilities, and Ministerial Recognition.
+- [Selected Work](https://phalnorakrattanak.com/work/): Case studies including 10th River Festival (Visit Kratié), Bun Phum Mekong Land, 32nd SEA Games 2023 ft. ABA Bank, and commercial video productions.
+- [Visual Gallery](https://phalnorakrattanak.com/gallery/): Aerial drone photography, event coverage, architecture, and cultural documentary stills across 14+ Cambodian provinces.
+- [Experience & Credentials](https://phalnorakrattanak.com/experience/): Career timeline, education, and six digital marketing & Generative AI certifications from Google, Meta, IBM, UIUC, and Johns Hopkins.
+- [Diary & Milestones](https://phalnorakrattanak.com/diary/): Chronological archive of 57 major productions, national events, and career milestones.
+- [Contact](https://phalnorakrattanak.com/contact/): Direct email, phone, Telegram, and collaboration inquiry details.
+- [Terms of Use](https://phalnorakrattanak.com/terms/): Portfolio licensing, copyright, and usage terms.
+- [Privacy Policy](https://phalnorakrattanak.com/privacy/): Privacy and data practices.
+
+## Machine-Readable Resources
+- [Markdown Homepage](https://phalnorakrattanak.com/index.md): Clean Markdown representation of the homepage (also served when requesting `/` with `Accept: text/markdown`).
+- [Sitemap](https://phalnorakrattanak.com/sitemap.xml): XML sitemap of all public pages.
+- [MCP Server Card](https://phalnorakrattanak.com/.well-known/mcp/server-card.json): SEP-1649 metadata describing available WebMCP tools and portfolio resources.
+
+## Services & Expertise
+- Campaign Coordination, Live Event Activations & AI-Accelerated Marketing
+- Strategic Social Media Growth & Creative Team Leadership (4.5M+ organic views, 98.6% non-follower reach)
+- End-to-End Commercial Video Production, Photography & Aerial Drone Cinematography
+
+## Contact
+- Email: norakrattanakphal@gmail.com
+- Phone / Telegram: +855 88 71 22 152 (https://t.me/+855887122152)
+- Location: Phnom Penh, Cambodia
+- Founded Platform: https://visitkratie.info
+- GitHub: https://github.com/norakrattanak
