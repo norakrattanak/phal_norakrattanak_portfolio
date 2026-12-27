@@ -1,0 +1,22 @@
+# Agent-ready headers & Markdown content negotiation for phalnorakrattanak.com
+ErrorDocument 404 /404.html
+
+<IfModule mod_mime.c>
+  AddType text/markdown .md
+  AddType application/json .json
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always append Link "<https://phalnorakrattanak.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  Header always append Link "<https://phalnorakrattanak.com/index.md>; rel=\"alternate\"; type=\"text/markdown\""
+  Header always append Link "<https://phalnorakrattanak.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+  Header always append Vary "Accept"
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Serve clean Markdown when an agent requests the homepage with Accept: text/markdown
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^$ /index.md [L,T=text/markdown;charset=utf-8]
+</IfModule>
