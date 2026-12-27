@@ -9,9 +9,11 @@ import {
   LANGUAGES,
   MINISTERIAL_RECOGNITION,
   SKILL_GROUPS,
+  TOOL_GROUPS,
   TRAINING,
 } from "@/data/experience";
 import { getMediaById } from "@/data/gallery";
+import { ToolIcon } from "@/components/ToolIcon";
 
 export const metadata: Metadata = {
   title: "Experience & Credentials",
@@ -345,6 +347,33 @@ export default function ExperiencePage() {
                           className="studio-pill rounded-full px-3 py-1 text-xs text-[var(--fg-muted)]"
                         >
                           {skill}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="studio-card rounded-3xl p-6">
+              <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[var(--accent-bright)]">
+                Software &amp; AI Stack
+              </h3>
+              <div className="mt-5 space-y-5">
+                {TOOL_GROUPS.map((group) => (
+                  <div key={group.id}>
+                    <h4 className="text-xs font-bold uppercase tracking-wider text-[var(--fg)]">
+                      {group.title}
+                    </h4>
+                    <div className="mt-2.5 flex flex-wrap gap-2">
+                      {group.items.map((tool) => (
+                        <span
+                          key={tool.name}
+                          title={`${tool.name} — ${tool.role}`}
+                          className="studio-pill inline-flex items-center gap-2 rounded-full py-1 pl-1.5 pr-3 text-xs font-medium text-[var(--fg-muted)]"
+                        >
+                          <ToolIcon name={tool.name} size="sm" />
+                          <span>{tool.name}</span>
                         </span>
                       ))}
                     </div>

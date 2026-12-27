@@ -287,6 +287,69 @@ export const SKILL_GROUPS: SkillGroup[] = [
   },
 ];
 
+export interface ToolItem {
+  name: string;
+  role: string;
+}
+
+export interface ToolGroup {
+  id: "ai" | "creative" | "marketing";
+  title: string;
+  subtitle: string;
+  items: ToolItem[];
+}
+
+export const TOOL_GROUPS: ToolGroup[] = [
+  {
+    id: "ai",
+    title: "AI & Automation",
+    subtitle: "Research, strategy, visual ideation & AI-accelerated workflows",
+    items: [
+      { name: "Gemini", role: "Strategy & Multimodal" },
+      { name: "ChatGPT", role: "Copy & Ideation" },
+      { name: "Claude", role: "Research & Writing" },
+      { name: "NotebookLM", role: "Briefs & Synthesis" },
+      { name: "Midjourney", role: "Visual Concepts" },
+      { name: "Kling / Runway", role: "AI Video" },
+      { name: "Higgsfield AI", role: "AI Cinema & Video" },
+      { name: "Antigravity", role: "AI Web & Workflows" },
+    ],
+  },
+  {
+    id: "creative",
+    title: "Video, 3D, Photo & Design",
+    subtitle: "Post-production, 3D archviz, color grading & aerial flight ops",
+    items: [
+      { name: "DaVinci Resolve", role: "Color & Edit" },
+      { name: "Adobe Premiere Pro", role: "Video Editing" },
+      { name: "After Effects", role: "Motion Graphics" },
+      { name: "Lightroom", role: "Photo Grading" },
+      { name: "Photoshop", role: "Retouching" },
+      { name: "CapCut", role: "Short-Form Reels" },
+      { name: "Canva", role: "Campaign Design" },
+      { name: "Twinmotion", role: "3D ArchViz & Renders" },
+      { name: "Blender", role: "3D Modeling & VFX" },
+      { name: "DJI Fly", role: "Aerial Drone Ops" },
+    ],
+  },
+  {
+    id: "marketing",
+    title: "Marketing, Ops & Web",
+    subtitle: "Paid campaigns, analytics, project boards & web publishing",
+    items: [
+      { name: "Meta Business Suite", role: "Social & Ads" },
+      { name: "TikTok Ads Manager", role: "Paid Short-Form" },
+      { name: "Google Ads", role: "Search & Display" },
+      { name: "Google Analytics", role: "Performance" },
+      { name: "Google Search Console", role: "SEO & Indexing" },
+      { name: "Trello", role: "Campaign Boards" },
+      { name: "Notion", role: "Docs & Planning" },
+      { name: "Google Workspace", role: "Team Ops" },
+      { name: "Next.js / Tailwind", role: "Web Publishing" },
+    ],
+  },
+];
+
 export const LANGUAGES = [
   { name: "Khmer", level: "Native" },
   { name: "English", level: "Proficient" },

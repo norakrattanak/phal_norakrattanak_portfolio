@@ -9,11 +9,14 @@ import {
   BookHeart,
   ChevronLeft,
   ChevronRight,
+  Clapperboard,
+  LayoutGrid,
   Mail,
   MapPin,
   Menu,
   Phone,
   Send,
+  Sparkles,
   X,
 } from "lucide-react";
 import { PROFILE } from "@/data/profile";
@@ -24,12 +27,14 @@ import {
   EDUCATION,
   EXPERIENCE_ROLES,
   MINISTERIAL_RECOGNITION,
+  TOOL_GROUPS,
 } from "@/data/experience";
 import type { GalleryCategory, MediaAsset } from "@/data/gallery";
 import { ThemeToggle } from "./ThemeToggle";
 import { CopyEmailButton } from "./CopyEmailButton";
 import { CaseStudyModal } from "./CaseStudyModal";
 import { VideoShowcase } from "./VideoShowcase";
+import { ToolIcon } from "./ToolIcon";
 
 interface EditorialLandingV2Props {
   mediaById: Record<string, MediaAsset>;
@@ -626,6 +631,72 @@ export function EditorialLandingV2({
                   </p>
                 </div>
               ))}
+            </div>
+          </div>
+
+          {/* Software & AI Toolkit Strip */}
+          <div className="mt-16 border-t border-[var(--border)] pt-12">
+            <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--accent-bright)]">
+                  Daily Stack · Software &amp; AI
+                </p>
+                <h3 className="display-lg mt-2 text-2xl uppercase sm:text-4xl">
+                  Tools &amp; <span className="text-[var(--accent)]">AI Workflow</span>
+                </h3>
+              </div>
+              <p className="max-w-md text-xs leading-relaxed text-[var(--fg-muted)] sm:text-right sm:text-sm">
+                The creative software, AI models, and marketing platforms I use daily
+                to ship campaigns fast.
+              </p>
+            </div>
+
+            <div className="mt-8 grid gap-5 lg:grid-cols-3">
+              {TOOL_GROUPS.map((group) => {
+                const Icon =
+                  group.id === "ai"
+                    ? Sparkles
+                    : group.id === "creative"
+                    ? Clapperboard
+                    : LayoutGrid;
+                return (
+                  <div
+                    key={group.id}
+                    className="studio-card rounded-3xl p-5 sm:p-6"
+                  >
+                    <div className="flex items-center gap-2.5">
+                      <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent-bright)]">
+                        <Icon className="h-4 w-4" />
+                      </span>
+                      <h4 className="text-sm font-extrabold uppercase tracking-[0.08em] text-[var(--fg)]">
+                        {group.title}
+                      </h4>
+                    </div>
+                    <p className="mt-2 text-xs leading-relaxed text-[var(--fg-faint)]">
+                      {group.subtitle}
+                    </p>
+                    <div className="mt-4 grid grid-cols-2 gap-2.5">
+                      {group.items.map((tool) => (
+                        <div
+                          key={tool.name}
+                          title={`${tool.name} — ${tool.role}`}
+                          className="flex items-center gap-2.5 rounded-2xl border border-[var(--border)] bg-[var(--bg-subtle)] p-2.5 transition-colors hover:border-[var(--accent-border)]"
+                        >
+                          <ToolIcon name={tool.name} size="md" />
+                          <div className="min-w-0">
+                            <span className="block truncate text-xs font-bold leading-tight text-[var(--fg)]">
+                              {tool.name}
+                            </span>
+                            <span className="mt-0.5 block truncate font-mono text-[10px] text-[var(--fg-faint)]">
+                              {tool.role}
+                            </span>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </section>
