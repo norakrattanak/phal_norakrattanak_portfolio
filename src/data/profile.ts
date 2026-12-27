@@ -142,7 +142,7 @@ export const PROFILE = {
     email: "norakrattanakphal@gmail.com",
     phoneDisplay: "+855 88 71 22 152",
     phoneHref: "tel:+855887122152",
-    telegramHref: "https://t.me/+855887122152",
+    telegramHref: "https://t.me/phalnorakrattanak",
     visitKratieUrl: "https://visitkratie.info",
     visitKratieLabel: "visitkratie.info",
   },

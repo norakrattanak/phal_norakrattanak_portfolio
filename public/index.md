@@ -30,7 +30,7 @@ Phnom Penh, Cambodia · Founder of **[Visit Kratié](https://visitkratie.info)**
 
 ## Direct Contact
 - **Email:** norakrattanakphal@gmail.com
-- **Phone / Telegram:** +855 88 71 22 152 (https://t.me/+855887122152)
+- **Phone / Telegram:** +855 88 71 22 152 (https://t.me/phalnorakrattanak)
 - **Website:** https://phalnorakrattanak.com
 - **Visit Kratié:** https://visitkratie.info
 - **GitHub:** https://github.com/norakrattanak
