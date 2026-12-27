@@ -35,6 +35,7 @@ import { CopyEmailButton } from "./CopyEmailButton";
 import { CaseStudyModal } from "./CaseStudyModal";
 import { VideoShowcase } from "./VideoShowcase";
 import { ToolIcon } from "./ToolIcon";
+import { BrandLogo } from "./BrandLogo";
 
 interface EditorialLandingV2Props {
   mediaById: Record<string, MediaAsset>;
@@ -80,6 +81,9 @@ export function EditorialLandingV2({
   const seaGamesCase = CASE_STUDIES.find((c) => c.slug === "sea-games-2023-aba-bank")!;
   const concertCase = CASE_STUDIES.find(
     (c) => c.slug === "cambodia-bonding-concert-festivals"
+  )!;
+  const svayRiengCupCase = CASE_STUDIES.find(
+    (c) => c.slug === "svay-rieng-cup-final"
   )!;
   const kiloCase = CASE_STUDIES.find((c) => c.slug === "kilotravel-tourism-campaigns")!;
   const droneCase = CASE_STUDIES.find(
@@ -401,14 +405,18 @@ export function EditorialLandingV2({
                     {directBrands.items.map((b) => (
                       <div
                         key={b.name}
-                        className="rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] px-3.5 py-3"
+                        title={`${b.name} — ${b.sector}`}
+                        className="flex items-center gap-3 rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] p-2.5 transition-colors hover:border-[var(--accent-border)]"
                       >
-                        <span className="block text-xs font-bold leading-snug text-[var(--fg)]">
-                          {b.name}
-                        </span>
-                        <span className="mt-0.5 block font-mono text-[10px] text-[var(--fg-faint)]">
-                          {b.sector}
-                        </span>
+                        <BrandLogo name={b.name} />
+                        <div className="min-w-0">
+                          <span className="block truncate text-xs font-bold leading-snug text-[var(--fg)]">
+                            {b.name}
+                          </span>
+                          <span className="mt-0.5 block truncate font-mono text-[10px] text-[var(--fg-faint)]">
+                            {b.sector}
+                          </span>
+                        </div>
                       </div>
                     ))}
                   </div>
@@ -428,14 +436,18 @@ export function EditorialLandingV2({
                       {indirectBrands.items.map((b) => (
                         <div
                           key={b.name}
-                          className="rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] px-3.5 py-3"
+                          title={`${b.name} — ${b.sector}`}
+                          className="flex items-center gap-3 rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] p-2.5 transition-colors hover:border-[var(--accent-border)]"
                         >
-                          <span className="block text-xs font-bold leading-snug text-[var(--fg)]">
-                            {b.name}
-                          </span>
-                          <span className="mt-0.5 block font-mono text-[10px] text-[var(--fg-faint)]">
-                            {b.sector}
-                          </span>
+                          <BrandLogo name={b.name} />
+                          <div className="min-w-0">
+                            <span className="block truncate text-xs font-bold leading-snug text-[var(--fg)]">
+                              {b.name}
+                            </span>
+                            <span className="mt-0.5 block truncate font-mono text-[10px] text-[var(--fg-faint)]">
+                              {b.sector}
+                            </span>
+                          </div>
                         </div>
                       ))}
                     </div>
@@ -456,34 +468,40 @@ export function EditorialLandingV2({
                             href={b.href}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="flex items-center justify-between rounded-2xl border border-[var(--accent-border)] bg-[var(--accent-soft)] px-4 py-3 transition-colors hover:border-[var(--accent)]"
+                            className="flex items-center justify-between gap-3 rounded-2xl border border-[var(--accent-border)] bg-[var(--accent-soft)] p-3 transition-colors hover:border-[var(--accent)]"
                           >
-                            <div>
-                              <span className="block text-xs font-bold text-[var(--fg)]">
-                                {b.name}{" "}
-                                {b.khmer && (
-                                  <span className="khmer-text font-normal text-[var(--fg-muted)]">
-                                    · {b.khmer}
-                                  </span>
-                                )}
-                              </span>
-                              <span className="font-mono text-[10px] text-[var(--accent-bright)]">
-                                {b.sector}
-                              </span>
+                            <div className="flex min-w-0 items-center gap-3">
+                              <BrandLogo name={b.name} />
+                              <div className="min-w-0">
+                                <span className="block truncate text-xs font-bold text-[var(--fg)]">
+                                  {b.name}{" "}
+                                  {b.khmer && (
+                                    <span className="khmer-text font-normal text-[var(--fg-muted)]">
+                                      · {b.khmer}
+                                    </span>
+                                  )}
+                                </span>
+                                <span className="font-mono text-[10px] text-[var(--accent-bright)]">
+                                  {b.sector}
+                                </span>
+                              </div>
                             </div>
-                            <ArrowUpRight className="h-4 w-4 text-[var(--accent-bright)]" />
+                            <ArrowUpRight className="h-4 w-4 shrink-0 text-[var(--accent-bright)]" />
                           </a>
                         ) : (
                           <div
                             key={b.name}
-                            className="rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] px-4 py-3"
+                            className="flex items-center gap-3 rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] p-3 transition-colors hover:border-[var(--accent-border)]"
                           >
-                            <span className="block text-xs font-bold text-[var(--fg)]">
-                              {b.name}
-                            </span>
-                            <span className="font-mono text-[10px] text-[var(--fg-faint)]">
-                              {b.sector}
-                            </span>
+                            <BrandLogo name={b.name} />
+                            <div className="min-w-0">
+                              <span className="block truncate text-xs font-bold text-[var(--fg)]">
+                                {b.name}
+                              </span>
+                              <span className="font-mono text-[10px] text-[var(--fg-faint)]">
+                                {b.sector}
+                              </span>
+                            </div>
                           </div>
                         )
                       )}
@@ -493,38 +511,58 @@ export function EditorialLandingV2({
               </div>
             </div>
 
-            {/* Right: Organic 4-Photo Rounded Collage (Deck Slide 4 — Drive Masterpieces) */}
+            {/* Right: Organic 4-Photo Rounded Collage matched to Partner Companies */}
             <div className="grid grid-cols-2 gap-3 lg:col-span-4">
               <div className="space-y-3">
-                <div className="aspect-[3/4] overflow-hidden rounded-[26px] border border-[var(--border)]">
+                <div className="relative aspect-[3/4] overflow-hidden rounded-[26px] border border-[var(--border)]">
                   <img
-                    src={mediaById["drive-hanuman-night"].thumb}
-                    alt="Live concert backstage laser lighting"
-                    className="h-full w-full object-cover"
+                    src={mediaById["drive-pkr-jersey"].thumb}
+                    alt="Preah Khan Reach Svay Rieng FC official kit launch shoot"
+                    className="h-full w-full object-cover object-top"
                   />
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent px-3.5 pb-3 pt-8">
+                    <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-white">
+                      PKR Svay Rieng FC
+                    </span>
+                  </div>
                 </div>
-                <div className="aspect-[4/3] overflow-hidden rounded-[26px] border border-[var(--border)]">
+                <div className="relative aspect-[4/3] overflow-hidden rounded-[26px] border border-[var(--border)]">
                   <img
-                    src={mediaById["drive-song-saa"].thumb}
-                    alt="Song Saa Private Island turquoise aerial"
+                    src={mediaById["mekong-land-twilight"].thumb}
+                    alt="Borey Mekong Land illuminated gateway at blue hour"
                     className="h-full w-full object-cover"
                   />
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent px-3.5 pb-3 pt-8">
+                    <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-white">
+                      Borey Mekong Land
+                    </span>
+                  </div>
                 </div>
               </div>
               <div className="space-y-3 pt-6">
-                <div className="aspect-[4/3] overflow-hidden rounded-[26px] border border-[var(--border)]">
+                <div className="relative aspect-[4/3] overflow-hidden rounded-[26px] border border-[var(--border)]">
                   <img
-                    src={mediaById["drive-celebrating-17"].thumb}
-                    alt="Celebrating Cambodia Royal Palace riverfront"
+                    src={mediaById["drive-bun-phumm"].thumb}
+                    alt="Bon Phum cultural festival production"
                     className="h-full w-full object-cover"
                   />
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent px-3.5 pb-3 pt-8">
+                    <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-white">
+                      Bon Phum
+                    </span>
+                  </div>
                 </div>
-                <div className="aspect-[3/4] overflow-hidden rounded-[26px] border border-[var(--border)]">
+                <div className="relative aspect-[3/4] overflow-hidden rounded-[26px] border border-[var(--border)]">
                   <img
-                    src={mediaById["drive-night-remember"].thumb}
-                    alt="Khmer classical Chapey Dong Veng stage performance"
-                    className="h-full w-full object-cover"
+                    src={mediaById["bts-camera-rig"].thumb}
+                    alt="KiloTRAVEL on-set camera production"
+                    className="h-full w-full object-cover object-top"
                   />
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent px-3.5 pb-3 pt-8">
+                    <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-white">
+                      KiloTRAVEL
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -708,51 +746,43 @@ export function EditorialLandingV2({
           id="projects"
           className="scroll-mt-20 space-y-20 border-t border-[var(--border)] py-16 sm:space-y-28 sm:py-24"
         >
-          {/* SPREAD 1 — REGIONAL CAMPAIGN RIVER FESTIVAL (Slide 6: Text Left · Photo Right) */}
+          {/* SPREAD 1 — SEA GAMES 2023 FT. ABA BANK (Main Portfolio Project: Text Left · Photos Right) */}
           <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-6">
               <p className="font-mono text-xs uppercase tracking-[0.18em] text-[var(--fg-faint)]">
-                30 March, 2026 · Visit Kratié × Ministry of Tourism
+                May 2023 · Official Agency Partner
               </p>
               <h2 className="display-xl mt-3 text-4xl uppercase sm:text-6xl">
                 <span className="block text-[var(--fg)]">Portfolio</span>
                 <span className="block text-[var(--accent)]">Project</span>
               </h2>
               <p className="mt-4 text-base font-extrabold uppercase tracking-tight text-[var(--fg)] sm:text-lg">
-                <span className="text-[var(--accent)]">Regional Campaign</span> River
-                Festival
+                <span className="text-[var(--fg)]">SEA Games 2023 </span>
+                <span className="text-[var(--accent)]">ft. ABA Bank</span>
               </p>
               <p className="mt-1 text-xs font-semibold text-[var(--fg-muted)]">
-                In collaboration with the Ministry of Tourism · Founded{" "}
-                <a
-                  href={PROFILE.contact.visitKratieUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[var(--accent-bright)] underline underline-offset-4"
-                >
-                  visitkratie.info
-                </a>
+                On-Site Digital Media Lead &amp; Photographer · Morodok Techo National Stadium
               </p>
 
-              {/* Oversized Slide 6 Stat Line */}
+              {/* Oversized Stat Line */}
               <div className="mt-6 flex flex-wrap items-baseline gap-x-3 gap-y-1 font-mono text-xl font-extrabold sm:text-2xl">
-                <span className="text-[var(--accent)]">42 CONTENTS</span>
+                <span className="text-[var(--accent)]">~3,000 PHOTOS/DAY</span>
                 <span className="text-[var(--fg-faint)]">|</span>
-                <span className="text-[var(--fg)]">2,851,349 VIEWS</span>
+                <span className="text-[var(--fg)]">REAL-TIME COVERAGE</span>
               </div>
 
               <p className="mt-4 text-sm leading-relaxed text-[var(--fg-muted)] sm:text-base">
-                {riverCase.summary}
+                {seaGamesCase.summary}
               </p>
 
               <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--border)] pt-5">
                 <div className="font-mono text-lg font-extrabold sm:text-xl">
-                  <span className="text-[var(--fg)]">300,000+ </span>
-                  <span className="text-[var(--accent)]">ATTENDEES</span>
+                  <span className="text-[var(--fg)]">TIER-1 </span>
+                  <span className="text-[var(--accent)]">PREMIER SPONSOR</span>
                 </div>
                 <button
                   type="button"
-                  onClick={() => setSelectedCase(riverCase)}
+                  onClick={() => setSelectedCase(seaGamesCase)}
                   className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--accent-bright)] hover:underline cursor-pointer"
                 >
                   Full Case &amp; Photos
@@ -762,121 +792,123 @@ export function EditorialLandingV2({
             </div>
 
             <div className="lg:col-span-6">
-              <div
-                onClick={() => setSelectedCase(riverCase)}
-                className="group relative aspect-[4/4.3] overflow-hidden rounded-[32px] border border-[var(--border)] bg-[var(--bg-elevated)] cursor-pointer"
-              >
-                <img
-                  src={mediaById["kratie-stupa-topdown"].full}
-                  alt={riverCase.title}
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent p-6">
-                  <span className="khmer-text block text-lg font-bold text-white">
-                    ទស្សនាខេត្តក្រចេះ · ៤២ មាតិកា
-                  </span>
-                  <span className="font-mono text-xs text-[#93C5FD]">
-                    2,851,349 VIEWS · MINISTERIAL RECOGNITION
-                  </span>
+              <div className="space-y-3">
+                <div
+                  onClick={() => setSelectedCase(seaGamesCase)}
+                  className="group relative aspect-[16/10.5] overflow-hidden rounded-[32px] border border-[var(--border)] bg-[var(--bg-elevated)] cursor-pointer"
+                >
+                  <img
+                    src={mediaById["drive-seagame-9"].full}
+                    alt="32nd SEA Games Morodok Techo Stadium fireworks ceremony"
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  />
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent p-6">
+                    <span className="khmer-text block text-lg font-bold text-white">
+                      ស៊ីហ្គេមលើកទី៣២ · 32nd SEA Games
+                    </span>
+                    <span className="font-mono text-xs text-[#93C5FD]">
+                      ~3,000 PHOTOS/DAY · OFFICIAL AGENCY PARTNER FOR ABA BANK
+                    </span>
+                  </div>
+                </div>
+                <div className="grid grid-cols-2 gap-3">
+                  <div
+                    onClick={() => setSelectedCase(seaGamesCase)}
+                    className="group aspect-[4/3] overflow-hidden rounded-[22px] border border-[var(--border)] bg-[var(--bg-elevated)] cursor-pointer"
+                  >
+                    <img
+                      src={mediaById["seagames-bokator-leap-aba"].thumb}
+                      alt="32nd SEA Games Kun Bokator mid-air leap with ABA Bank branding"
+                      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.04]"
+                    />
+                  </div>
+                  <div
+                    onClick={() => setSelectedCase(seaGamesCase)}
+                    className="group aspect-[4/3] overflow-hidden rounded-[22px] border border-[var(--border)] bg-[var(--bg-elevated)] cursor-pointer"
+                  >
+                    <img
+                      src={mediaById["seagames-volleyball-aba"].thumb}
+                      alt="32nd SEA Games Cambodia volleyball victory in front of ABA Bank banner"
+                      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.04]"
+                    />
+                  </div>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* SPREAD 2 — BUN PHUM MEKONG LAND (Slide 7: Photo Left · Text Right) */}
-          <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
-            <div className="order-2 lg:order-1 lg:col-span-6">
-              <div className="space-y-3">
-                <div
-                  onClick={() => setSelectedCase(bunPhumCase)}
-                  className="group aspect-[16/10.5] overflow-hidden rounded-[32px] border border-[var(--border)] bg-[var(--bg-elevated)] cursor-pointer"
-                >
-                  <img
-                    src={mediaById["bun-phum-trot-dance"].full}
-                    alt={bunPhumCase.title}
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                  />
-                </div>
-                <div
-                  onClick={() => setSelectedCase(bunPhumCase)}
-                  className="group aspect-[21/9] overflow-hidden rounded-[24px] border border-[var(--border)] bg-[var(--bg-elevated)] cursor-pointer"
-                >
-                  <img
-                    src={mediaById["bun-phum-entrance-arch"].full}
-                    alt="Bun Phum Mekong Land bamboo entrance archway"
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                  />
-                </div>
-              </div>
-            </div>
-
-            <div className="order-1 lg:order-2 lg:col-span-6">
-              <p className="font-mono text-xs uppercase tracking-[0.18em] text-[var(--fg-faint)]">
-                12 April, 2026 · Borey Mekong Land
-              </p>
-              <h2 className="display-xl mt-3 text-4xl uppercase sm:text-6xl">
-                <span className="block text-[var(--fg)]">Portfolio</span>
-                <span className="block text-[var(--accent)]">Project</span>
-              </h2>
-              <p className="mt-4 text-base font-extrabold uppercase tracking-tight sm:text-lg">
-                <span className="text-[var(--accent)]">Bun Phum </span>
-                <span className="text-[var(--fg)]">Mekong Land</span>
-              </p>
-              <p className="mt-1 text-xs font-semibold text-[var(--fg-muted)]">
-                Conceptualized and proposed by Phal Norakrattanak
-              </p>
-
-              <div className="mt-5 font-mono text-xl font-extrabold uppercase sm:text-2xl">
-                <span className="text-[var(--fg)]">1st </span>
-                <span className="text-[var(--accent)]">Edition KNY Event</span>
-              </div>
-
-              <p className="mt-4 text-sm leading-relaxed text-[var(--fg-muted)] sm:text-base">
-                Proposed and spearheaded the first-ever Khmer New Year celebration for
-                Mekong Land at Golden Avenue. Designed a vibrant community experience
-                featuring a curated &ldquo;Made in Cambodia&rdquo; pop-up market,
-                children&apos;s playground, active traditional games, and a signature
-                Trot Dance spanning all three Mekong Land projects.
-              </p>
-
-              <div className="mt-6 flex items-center justify-between border-t border-[var(--border)] pt-5">
-                <span className="khmer-text text-xs text-[var(--fg-faint)]">
-                  បុណ្យភូមិ មេគង្គលែន
-                </span>
+          {/* SPREAD 2 — COMPACT DUAL-SPLIT SHOWCASE: BUN PHUM + RIVER FESTIVAL + CAMBODIA BEER + SVAY RIENG CUP */}
+          <div className="space-y-12 border-t border-[var(--border)] pt-16">
+            {/* Row 1: Bun Phum Mekong Land */}
+            <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
+              <div className="order-2 lg:order-1 lg:col-span-6">
+                <p className="font-mono text-xs uppercase tracking-[0.18em] text-[var(--fg-faint)]">
+                  April 2026 · Borey Mekong Land · 1st Edition KNY Event
+                </p>
+                <h3 className="display-lg mt-2 text-3xl uppercase sm:text-4xl">
+                  <span className="text-[var(--accent)]">Bun Phum </span>
+                  <span className="text-[var(--fg)]">Mekong Land</span>
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-[var(--fg-muted)]">
+                  Proposed and spearheaded the first-ever Khmer New Year celebration for
+                  Mekong Land at Golden Avenue—featuring a &ldquo;Made in Cambodia&rdquo;
+                  pop-up market, traditional games, and a signature Trot Dance across
+                  all three projects.
+                </p>
                 <button
                   type="button"
                   onClick={() => setSelectedCase(bunPhumCase)}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--accent-bright)] hover:underline cursor-pointer"
+                  className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--accent-bright)] hover:underline cursor-pointer"
                 >
                   Full Case &amp; Photos
                   <ArrowUpRight className="h-4 w-4" />
                 </button>
               </div>
-            </div>
-          </div>
 
-          {/* SPREAD 3 — DUAL SPLIT: SEA GAMES ft. ABA BANK + CAMBODIA BEER CONCERT (Slide 8) */}
-          <div className="space-y-12 border-t border-[var(--border)] pt-16">
-            {/* Top Row: SEA Games ft. ABA Bank */}
-            <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
-              <div className="grid grid-cols-2 gap-3 lg:col-span-6">
+              <div className="order-1 grid grid-cols-2 gap-3 lg:order-2 lg:col-span-6">
                 <div
-                  onClick={() => setSelectedCase(seaGamesCase)}
+                  onClick={() => setSelectedCase(bunPhumCase)}
                   className="aspect-[4/3] overflow-hidden rounded-[24px] border border-[var(--border)] cursor-pointer"
                 >
                   <img
-                    src={mediaById["drive-seagame-9"].thumb}
-                    alt="32nd SEA Games Morodok Techo Stadium fireworks ceremony"
+                    src={mediaById["bun-phum-trot-dance"].thumb}
+                    alt={bunPhumCase.title}
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-[1.04]"
                   />
                 </div>
                 <div
-                  onClick={() => setSelectedCase(seaGamesCase)}
+                  onClick={() => setSelectedCase(bunPhumCase)}
                   className="aspect-[4/3] overflow-hidden rounded-[24px] border border-[var(--border)] cursor-pointer"
                 >
                   <img
-                    src={mediaById["drive-seagame-6"].thumb}
-                    alt="32nd SEA Games Morodok Techo National Stadium aerial"
+                    src={mediaById["bun-phum-entrance-arch"].thumb}
+                    alt="Bun Phum Mekong Land bamboo entrance archway"
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-[1.04]"
+                  />
+                </div>
+              </div>
+            </div>
+
+            {/* Row 2: Regional Campaign River Festival */}
+            <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
+              <div className="grid grid-cols-2 gap-3 lg:col-span-6">
+                <div
+                  onClick={() => setSelectedCase(riverCase)}
+                  className="aspect-[4/3] overflow-hidden rounded-[24px] border border-[var(--border)] cursor-pointer"
+                >
+                  <img
+                    src={mediaById["kratie-river-festival-fireworks-2026"].thumb}
+                    alt="10th River Festival fireworks exploding over Kratié Mekong riverfront"
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-[1.04]"
+                  />
+                </div>
+                <div
+                  onClick={() => setSelectedCase(riverCase)}
+                  className="aspect-[4/3] overflow-hidden rounded-[24px] border border-[var(--border)] cursor-pointer"
+                >
+                  <img
+                    src={mediaById["kratie-riverfront-twilight-aerial"].thumb}
+                    alt="Kratié Mekong riverfront illuminated at blue hour"
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-[1.04]"
                   />
                 </div>
@@ -884,23 +916,33 @@ export function EditorialLandingV2({
 
               <div className="min-w-0 lg:col-span-6">
                 <p className="font-mono text-xs uppercase tracking-[0.18em] text-[var(--fg-faint)]">
-                  May 2023 · Official Agency Partner
+                  March 2026 · Visit Kratié × Ministry of Tourism
                 </p>
                 <h3 className="display-lg mt-2 text-3xl uppercase sm:text-4xl">
-                  <span className="text-[var(--fg)]">SEA Games 2023 </span>
-                  <span className="text-[var(--accent)]">ft. ABA Bank</span>
+                  <span className="text-[var(--accent)]">Regional Campaign </span>
+                  <span className="text-[var(--fg)]">River Festival</span>
                 </h3>
                 <p className="mt-3 text-sm leading-relaxed text-[var(--fg-muted)]">
-                  {seaGamesCase.summary}
+                  {riverCase.summary}
                 </p>
-                <button
-                  type="button"
-                  onClick={() => setSelectedCase(seaGamesCase)}
-                  className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--accent-bright)] hover:underline cursor-pointer"
-                >
-                  View Coverage (~3,000 Photos/Day)
-                  <ArrowUpRight className="h-4 w-4" />
-                </button>
+                <div className="mt-4 flex flex-wrap items-center gap-4">
+                  <button
+                    type="button"
+                    onClick={() => setSelectedCase(riverCase)}
+                    className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--accent-bright)] hover:underline cursor-pointer"
+                  >
+                    View Case (42 Contents · 2.85M Views · 300K+ Attendees)
+                    <ArrowUpRight className="h-4 w-4" />
+                  </button>
+                  <a
+                    href={PROFILE.contact.visitKratieUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-mono text-xs text-[var(--fg-muted)] underline underline-offset-4 hover:text-[var(--accent-bright)]"
+                  >
+                    visitkratie.info
+                  </a>
+                </div>
               </div>
             </div>
 
@@ -948,6 +990,53 @@ export function EditorialLandingV2({
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-[1.04]"
                   />
                 </div>
+              </div>
+            </div>
+
+            {/* Third Row: Final Svay Rieng Cup */}
+            <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
+              <div className="grid grid-cols-2 gap-3 lg:col-span-6">
+                <div
+                  onClick={() => setSelectedCase(svayRiengCupCase)}
+                  className="aspect-[4/3] overflow-hidden rounded-[24px] border border-[var(--border)] cursor-pointer"
+                >
+                  <img
+                    src={mediaById["svay-rieng-cup-7th-final"].thumb}
+                    alt="7th Svay Rieng Cup 2025 Grand Final archway & media crew"
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-[1.04]"
+                  />
+                </div>
+                <div
+                  onClick={() => setSelectedCase(svayRiengCupCase)}
+                  className="aspect-[4/3] overflow-hidden rounded-[24px] border border-[var(--border)] cursor-pointer"
+                >
+                  <img
+                    src={mediaById["svay-rieng-stadium-night-aerial"].thumb}
+                    alt="Svay Rieng Stadium night aerial under floodlights"
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-[1.04]"
+                  />
+                </div>
+              </div>
+
+              <div className="min-w-0 lg:col-span-6">
+                <p className="font-mono text-xs uppercase tracking-[0.18em] text-[var(--fg-faint)]">
+                  Oct 2025 – 2026 · Media Team Lead &amp; Event Organizer
+                </p>
+                <h3 className="display-lg mt-2 text-3xl uppercase sm:text-4xl">
+                  <span className="text-[var(--fg)]">Final </span>
+                  <span className="text-[var(--accent)]">Svay Rieng Cup</span>
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-[var(--fg-muted)]">
+                  {svayRiengCupCase.summary}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => setSelectedCase(svayRiengCupCase)}
+                  className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--accent-bright)] hover:underline cursor-pointer"
+                >
+                  View Final Coverage &amp; Aerials
+                  <ArrowUpRight className="h-4 w-4" />
+                </button>
               </div>
             </div>
 

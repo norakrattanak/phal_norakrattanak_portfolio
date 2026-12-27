@@ -682,17 +682,6 @@
     "caption": "On-site production crew during Celebrating Cambodia 2025 coverage in Phnom Penh."
   },
   {
-    "id": "pkr-goal-celebration-2022",
-    "title": "Preah Khan Reach Svay Rieng FC — Goal Celebration",
-    "location": "Svay Rieng",
-    "year": "2022",
-    "category": "Sports & Football",
-    "featured": false,
-    "excludeFromGallery": false,
-    "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/Photo from Facebook/your_facebook_activity-2/posts/media/Mobileuploads_528820973949034/2130695240428258.avif",
-    "caption": "Mid-air goal celebration under stadium floodlights for Preah Khan Reach Svay Rieng FC."
-  },
-  {
     "id": "lakhon-khol-motion-blur",
     "title": "Lakhon Khol — Motion & Spirit",
     "location": "Phnom Penh",
@@ -856,5 +845,115 @@
     "excludeFromGallery": true,
     "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/portfolio-site/assets/media-production-collage.jpg",
     "caption": "Behind-the-scenes collage of media production, field shoots, and creative direction across Cambodia."
+  },
+  {
+    "id": "svay-rieng-cup-7th-final",
+    "title": "7th Svay Rieng Cup 2025 — Grand Final Media Crew",
+    "location": "Svay Rieng",
+    "year": "2025",
+    "category": "Sports & Football",
+    "featured": true,
+    "excludeFromGallery": true,
+    "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/Photo from Facebook/your_facebook_activity-2/posts/media/Photos_520972858067179/3132843706880068.jpg",
+    "caption": "Organizing and media production crew on the floodlit pitch beneath the 7th Svay Rieng Cup 2025 Grand Final archway."
+  },
+  {
+    "id": "svay-rieng-stadium-night-aerial",
+    "title": "Svay Rieng Stadium — Cup Night Aerial",
+    "location": "Svay Rieng",
+    "year": "2026",
+    "category": "Aerial & Drone",
+    "featured": true,
+    "excludeFromGallery": false,
+    "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/Photo from Facebook/your_facebook_activity-2/posts/media/Mobileuploads_528820973949034/3475969252567510.jpg",
+    "caption": "Nighttime drone aerial over Svay Rieng Stadium illuminated across Krong Svay Rieng ahead of Svay Rieng Cup."
+  },
+  {
+    "id": "svay-rieng-stadium-pitch-night",
+    "title": "Svay Rieng Stadium — Floodlit Pitchside",
+    "location": "Svay Rieng",
+    "year": "2026",
+    "category": "Sports & Football",
+    "featured": false,
+    "excludeFromGallery": true,
+    "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/Photo from Facebook/your_facebook_activity-2/posts/media/Mobileuploads_528820973949034/3475969365900832.jpg",
+    "caption": "Pitch-level night production view inside Svay Rieng Stadium under full matchday floodlights."
+  },
+  {
+    "id": "svay-rieng-stadium-day-aerial",
+    "title": "Svay Rieng Stadium — Daytime Provincial Aerial",
+    "location": "Svay Rieng",
+    "year": "2026",
+    "category": "Aerial & Drone",
+    "featured": false,
+    "excludeFromGallery": true,
+    "source": "/Users/phalnorakrattanak/Documents/phal-norakrattanak/Photo from Facebook/your_facebook_activity-2/posts/media/Mobileuploads_528820973949034/3475871282577307.jpg",
+    "caption": "Daytime aerial overview of Svay Rieng Stadium and Krong Svay Rieng town."
+  },
+  {
+    "id": "seagames-bokator-leap-aba",
+    "src": "/Volumes/Nak Backup/Project/SEA Games/12 May/a1/100MSDCF/DSC08615.JPG",
+    "title": "32nd SEA Games — Kun Bokator Mid-Air Leap",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Sports & Football",
+    "featured": true,
+    "excludeFromGallery": false,
+    "caption": "High-shutter Sony A1 capture of Cambodian Kun Bokator athletes mid-air during the 32nd SEA Games for ABA Bank."
+  },
+  {
+    "id": "seagames-kunkhmer-flag",
+    "src": "/Volumes/Nak Backup/Project/SEA Games/12 May/a1/102MSDCF/DSC08738.JPG",
+    "title": "32nd SEA Games — Cambodian Warrior & National Flag",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Sports & Football",
+    "featured": true,
+    "excludeFromGallery": true,
+    "caption": "Cambodian martial artist celebrating in dramatic arena spotlight draped in the national flag during the 32nd SEA Games."
+  },
+  {
+    "id": "seagames-volleyball-aba",
+    "src": "/Volumes/Nak Backup/Project/SEA Games/07 ay 2022/100MSDCF/DSC08013.JPG",
+    "title": "32nd SEA Games — Cambodia Volleyball Victory ft. ABA Bank",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Sports & Football",
+    "featured": true,
+    "excludeFromGallery": true,
+    "caption": "Cambodian men's volleyball athletes celebrating a decisive point in front of ABA Bank arena branding."
+  },
+  {
+    "id": "seagames-podium-aba",
+    "src": "/Volumes/Nak Backup/Project/SEA Games/17 May/DCIM/100MSDCF/DSC09762.JPG",
+    "title": "32nd SEA Games — Cambodian Medalists ft. ABA Bank",
+    "location": "Phnom Penh",
+    "year": "2023",
+    "category": "Sports & Football",
+    "featured": false,
+    "excludeFromGallery": true,
+    "caption": "Cambodian medalists holding the national flag on the 32nd SEA Games podium beneath ABA Bank sponsor branding."
+  },
+  {
+    "id": "kratie-riverfront-twilight-aerial",
+    "src": "/Volumes/Nak Backup/Project/Visit Kratie/Kratie/VisitKKratie-12.jpg",
+    "title": "Visit Kratié — Mekong Riverfront at Blue Hour",
+    "location": "Kratié Province",
+    "year": "2026",
+    "category": "Aerial & Drone",
+    "featured": true,
+    "excludeFromGallery": false,
+    "caption": "Blue-hour drone panorama over Kratié's illuminated Mekong riverfront promenade captured for Visit Kratié and the 10th River Festival."
+  },
+  {
+    "id": "river-festival-concert-crowd",
+    "src": "/Volumes/Nak Backup/Project/Visit Kratie/Visit Kratie/Photo/Edited/DSC05519.jpg",
+    "title": "10th River Festival — Mainstage & Night Crowd",
+    "location": "Kratié Province",
+    "year": "2026",
+    "category": "Concerts & Events",
+    "featured": false,
+    "excludeFromGallery": true,
+    "caption": "Packed riverfront concert crowd celebrating the 10th River Festival in Kratié Province."
   }
 ]
